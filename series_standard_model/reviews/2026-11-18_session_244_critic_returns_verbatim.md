@@ -945,3 +945,66 @@ Thomas's message is copied exactly. On the blocked slit, his picture can work, b
 ## Claude's response to the 4498 return (not part of the verbatim report)
 
 All twelve required changes taken in, after checking 4470 §1's "a volume of DP arc-separation around the axis of travel". The experimental references in changes 1 and 6 are cited as the critic gave them; they match Claude's own knowledge but were not re-fetched in this session. Optional notes 1–4 taken; 5–7 noted.
+
+## Patch 4499 — Independent critic (fresh context; read the 4499 reading, founder file and script, ran the script, checked against 4498, 4497, 4481 and todolist.md)
+
+### Return (verbatim)
+
+Critic return on Patch 4499 ("Never noticeable"). No files edited.
+
+**Verdict: accept with changes.** The numbers are right. The physics frame (the record sits in the receiver, not in the landing spot) is right. The main problems are three: §2, §5 and §6 treat his "no" as the gentler reading, which is an overclaim; "blurs nothing" is wrong; and "tens of thousands" in §6 is wrong for the ion.
+
+## Numbers check (script run: PASS, output matches the text)
+
+- **Sodium.** 23 u at 1000 m/s gives 3.82e-23 kg m/s; half of that is 1.910e-23. Correct.
+- **Helium at 300 K.** sqrt(m kB T) = 5.245e-24, so f = 0.275 ("about a quarter"). Correct.
+- **Helium at 1 µK.** 3.03e-28, so f = 1.586e-5, which is 1 in about 63,000. "One part in 60,000" is acceptable rounding.
+- **Ca+ ground state (ω = 2π × 1 MHz).** sqrt(ħmω/2) = 4.69e-27, so f = 2.46e-4, which is 1 in about 4,070. "One part in 4,000" is correct.
+- **Other checks.**
+  - 4481 §2's condition ("not lost in that system's own spread of momentum") is paraphrased fairly.
+  - 4497 §2 does say each arm carries half the momentum for an even split, whichever arm the core took. Attribution correct.
+  - The 4498 quote "will cause an absolute loss or gain of momentum" exists in `founders_voice/4498_core_stays_arcs_reform.md` line 16. Its subject is the DP-arc cloud's interaction. Correct.
+
+## Required changes
+
+1. **§2 first bullet overclaims.** "His answer is 'no.' Of 4498's fork, that is the gentler reading" states as fact what §7 itself calls the convenient branch, which his reason does not establish.
+   - His sentence is about "the gas to bump the atom": the gas acting on the passing atom, judged on the screen. It is not about a recoil record in the gas.
+   - His own 4498 words say "its trajectory would change", and if "its" is the gas atom, that is a gas recoil.
+   - Suggested: "**His answer is 'no.'** His reason concerns the passing atom's landing spot, not the gas atom's recoil, so it does not by itself pick a branch of 4498's fork. Read as the gentler reading (Claude's reading; the convenient branch, PD-008), it means no readable kick from the arm without the core. On that reading CPP agrees with quantum mechanics here (4498 §3). Against it stands 4498's 'its trajectory would change', if 'its' is the gas atom. §4 asks."
+   - Also: "TODO-4498-e answered" can stay.
+
+2. **§3 last paragraph: "which blurs nothing and records nothing" is wrong.** A kick below the receiver's spread is not nothing. It leaves no reliable record in one receiver, but it still lowers fringe visibility by the overlap factor, about exp(−q²/8σ_p²) per Gaussian receiver, and over many gas atoms those factors multiply. In quantum mechanics the visibility is set by that overlap.
+   - Suggested: "...exchange momentum below every receiver's spread. That leaves no reliable record in any single receiver. It still lowers the fringe visibility slightly, by the overlap of the receiver's kicked and unkicked states, and over many receivers the losses multiply. Whether CPP's empty-arm exchanges reproduce quantum mechanics' visibility is a further quantitative condition, not checked here."
+   - Add it to TODO-4499-a, or as TODO-4499-d.
+
+3. **§3 "cleanest form": the probability is misstated.** "Kicked readably with a probability equal to arm B's weight" should be "with a probability equal to arm B's weight times the single-path chance of a scatter". That matches §5's own re-scope of TODO-4498-c. Also make "the atom is found in B" read "the atom, detected right after the arms, is found in B". In the far field it shows arm B's single-slit pattern.
+
+4. **§3: state the squeeze explicitly.** "For every receiver, however cold" forces the allowed transfer toward zero. Spreads can be made arbitrarily small with colder receivers or weaker traps. That is in tension with his "absolute loss or gain of momentum", which rules out zero.
+   - Suggested, before the cleanest-form paragraph: "Since a receiver's spread can be made as small as one likes, a fixed nonzero transfer would sooner or later be readable. The condition can hold for every receiver only if the empty arm's transfer shrinks with the receiver's spread, or if readable kicks come only from the core's arm (below)."
+
+5. **§3 first paragraph: fidelity about the question.** "The question of 4498 §5 was about the gas atom: whether the gas atom it struck could show, by its own recoil, that it was struck." But 4498 §5 said only "kick a gas atom hard enough that the kick could be noticed", without saying where it would be noticed. 4498's own "cannot be bumped hard enough to change the arm" was also about the branch.
+   - Suggested: "The question of 4498 §5 did not say where the kick would be noticed, and his answer reads it as noticed in the atom's landing spot, a fair reading. The record Claude meant sits in the gas atom: ..."
+
+6. **§5 bookkeeping, TODO-4498-b.** "Answered toward the gentler reading, under TODO-4499-a's condition" closes a fork the reading admits is unsettled (§7).
+   - Suggested: move it to Re-scoped: "**TODO-4498-b** stays open: his 'no' is read (Claude's reading, convenient branch) toward the gentler side, conditional on TODO-4499-a and on his answer to 4499 §4."
+
+7. **§5 "Carried unchanged" omits TODO-4496-c.** 4498 re-scoped it, so it is still open, but it appears nowhere in 4499. Add "TODO-4496-c (as re-scoped at 4498)" to the carried list, or confirm in `todolist.md` that it was closed. Adding 4478 (a) to the carried list is fine.
+
+8. **§6 reply.**
+   - "Your 'no' is the answer that keeps CPP in line with quantum mechanics here" overclaims (§3 makes it conditional). Suggested: "Your 'no' keeps CPP in line with quantum mechanics here, provided one condition holds, and you're right that a single dot on the screen tells nothing."
+   - "would notice a push tens of thousands of times smaller" is wrong for the ion. Against the arcs' share the factors are about 60,000 (cold gas) and 4,000 (ion). Against room-temperature gas they are about 17,000 and 1,100. Suggested: "...would notice a push thousands to tens of thousands of times smaller than the arcs' share."
+   - "Cooled to a standstill" is wrong; a ground-state ion still jiggles. Use "cooled until it barely jiggles", which matches §4.
+
+9. **§7 PD-008: make it consistent with change 1.** Add: "§2 and §5 therefore keep TODO-4498-b open." The current text marks the branch but §2 and §5 act on it.
+
+## Optional notes
+
+- **Script.** The PASS test treats room-temperature helium (f = 0.27) as "a small fraction". The label would be more accurate as "every receiver can be kicked readably by less than the arcs' full share, cold receivers by a very small fraction".
+- **Readability criterion.** The momentum-spread test is the right per-receiver criterion. For a thermal, mixed receiver, the fringe-visibility effect also depends on how far the receiver is spread in position, so the table is conservative (it understates sensitivity). A footnote would do.
+- **§4 question.** It is fair, physical and not leading. Consider adding the coincidence follow-up so that a "yes" is immediately usable: "...does the ion ever start moving? If it does, which arm does the atom come out of, the ion's arm or the other one?" This mirrors 4498 §5 and feeds TODO-4499-b.
+- **Founder file disclosure.** Accurate. The chat question differs from 4498 §5 only in the lead-in "My question for you:", the lower-case "put", and the dropped second "put" ("and a detector" instead of "and put a detector"). "Differs slightly" is true; naming the differences would be more exact. His double spaces after periods are kept, consistent with "typography as sent".
+- **Founder file, statements extracted.** It lists only one. Consider also extracting the "single dot" statement: "An atomic core can land anywhere on the screen, at any time; you can't tell which arm had the gas in it by looking at a single dot on the screen."
+
+### Claude's response
+
+All nine required changes taken in as suggested (1: §2 bullet rewritten, branch marked; 2: "blurs nothing" replaced, visibility condition added as TODO-4499-d; 3: probability and detection place corrected; 4: the squeeze stated; 5: §3 fidelity sentence rewritten; 6: TODO-4498-b moved to Re-scoped, kept open; 7: TODO-4496-c carried (re-scoped at 4498, still open per todolist 4498); 8: §6 reply corrected in all three places; 9: §7 sentence added). All five optional notes taken in: script PASS label changed and the table re-pasted from a fresh run; position-spread footnote added in §3; coincidence follow-up added to the §4 question; founder-file disclosure names the three differences; the single-dot statement extracted.
