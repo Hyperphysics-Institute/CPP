@@ -1008,3 +1008,102 @@ Critic return on Patch 4499 ("Never noticeable"). No files edited.
 ### Claude's response
 
 All nine required changes taken in as suggested (1: §2 bullet rewritten, branch marked; 2: "blurs nothing" replaced, visibility condition added as TODO-4499-d; 3: probability and detection place corrected; 4: the squeeze stated; 5: §3 fidelity sentence rewritten; 6: TODO-4498-b moved to Re-scoped, kept open; 7: TODO-4496-c carried (re-scoped at 4498, still open per todolist 4498); 8: §6 reply corrected in all three places; 9: §7 sentence added). All five optional notes taken in: script PASS label changed and the table re-pasted from a fresh run; position-spread footnote added in §3; coincidence follow-up added to the §4 question; founder-file disclosure names the three differences; the single-dot statement extracted.
+
+## Patch 4500 — Independent critic (fresh context; read the 4500 reading and founder file against 4491–4499, theorem-registry.md and todolist.md; verified the citations by web search)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** The quotes are accurate and §3's argument holds up. The problems are three overclaims and one misattribution:
+- It treats his hedged "I don't think so" as settling the ion question.
+- It treats "zero net momentum" as if it meant "no record", which it does not.
+- It credits the sway in his message to the arcs. His own words tie it to a passing charged particle, a DI-bit effect.
+- It cites "4490's collision-disperses", which actually comes from his correction in 4491.
+
+Both citations check out (see 3 below). The todolist has no 4500 entry yet.
+
+## Required changes
+
+1. **The sway (title; §2 bullet 2; §6 ¶1; TODO-4500-b).** His sentence is "whether a single ion will sway forward and backward due to a charged particle passing through the other slit?" He then answers it with "There will be a DI-bit effect from the charged particle interactions." So the sway he names is a DI-bit sway caused by the charge, not an arc sway. Two consequences:
+   - The "reconciliation" of 4498's "absolute loss or gain" with "no net momentum" is Claude's alone. 4498's own words cut against it: "(depending on their absolute velocities). So, its trajectory would change" points to a net change, not a push and pull that cancel.
+   - 4499 §3 inferred that his 4498 words "rule out a transfer of exactly zero". His new answer reverses that, and the reading should say so.
+
+   Suggested wording for §2: "He asks whether the ion will sway because of a charged particle passing through the other slit, and answers that this is a DI-bit effect. Whether the arcs push and pull during passage, netting zero, is Claude's reading. It would reconcile 4498's 'absolute loss or gain' with 'no net momentum will be left', but it is in tension with his 4498 'depending on their absolute velocities … its trajectory would change' and with 4499 §3's inference that zero transfer was ruled out, which this revises. (Claude's reading; open, TODO-4500-b.)" In §6, change the sentence to "If the arcs sway the ion during passage and net to zero, that would fit …"
+
+2. **"Zero net momentum" does not mean "no record" (title; §2 bullet 1; §5; §6).** A transient force with ∫F dt = 0 can still change the ion's state:
+   - A free ion is left displaced by −(1/m)∫t F dt.
+   - A trapped ion is left oscillating, with a motional displacement ∝ ∫F e^{iωt} dt. That is zero only for a pulse much shorter than the trap period, or a specially shaped one.
+   - Either can leave a path-dependent phase.
+
+   Any of these, if larger than the ion's own spread, is a readable record in the empty arm. That would be the 4498 §3 departure even with zero net transfer. So "not even the coldest ion is left moving" does not follow from his sentence: 4499 §4 asked whether the ion "starts moving", and in a trap that means motional excitation, not net momentum.
+   - Replace "met in its strongest form" with: "met for net momentum; the full condition is that the empty arm's passage leaves the receiver's state unchanged (no residual displacement, motional excitation or path-dependent phase), which his answer does not yet address."
+   - Add this to TODO-4500-b, or make it a new TODO-4500-f, in the todolist in the same patch (D-9).
+   - Re-scope TODO-4499-a (still open) rather than marking it "met".
+
+3. **Citations (§2 last bullet; TODO-4500-d).** Both are verified; volume and page confirmed by search:
+   - J. Schmiedmayer, M. S. Chapman, C. R. Ekstrom, T. D. Hammond, S. Wehinger, D. E. Pritchard, Phys. Rev. Lett. 74, 1043 (1995). The bibliography I fetched gives no title; the search results suggest "Index of refraction of various gases for sodium matter waves" — check before adding a title.
+   - C. R. Ekstrom, J. Schmiedmayer, M. S. Chapman, T. D. Hammond, D. E. Pritchard, "Measurement of the electric polarizability of sodium with an atom interferometer," Phys. Rev. A 51, 3883–3888 (1995). The file has this volume and page right.
+   - Add the Phys. Rev. Lett. 74, 1043 reference for Schmiedmayer.
+   - Fix "Gas … with no scattering": the gas cell also attenuates the beam (Im n, real scattering). Suggested: "Gas in one arm shifts the fringes through forward scattering, which gives the atom no recoil (Re n), alongside loss from real scattering (Im n). A field on one arm shifts them with no scattering (Ekstrom et al.)."
+
+4. **The 1/r⁴ correction (§2 bullet 4) is itself partly wrong.**
+   - The potential is U = −αq²/(2r⁴) in Gaussian units, with α the polarizability volume. It is attractive, so the minus sign belongs there.
+   - The force (the "pull") falls as 1/r⁵, not 1/r⁴.
+   - His "1/r³" is correct for a molecule with a standing dipole: the dipole's field, and the force on a charge, go as 1/r³. He wrote "atom or molecule".
+
+   Suggested: "For an atom, which has no standing dipole, the ion induces one: the potential is about −αq²/2r⁴ (Gaussian) and the force falls as 1/r⁵, steeper than the 1/r³ he gave. His 1/r³ holds for a polar molecule's standing dipole. The direction of his point holds either way."
+
+5. **"Collision disperses" attribution (header "Reads against", §3).** This comes from his correction at 4491 §1 (4490 (d), as recorded at 4491). 4490 does not say it. Cite "4491 §1 (his correction to 4490 (d))".
+
+6. **"I don't think so" treated as settled (title; §2; §5; §6; §7 "Agreed").** His answer is hedged. He also adds "Possibly there would be an effect that is noticeable on the ion if the system could be set up like that", and the reading omits that sentence. He did not answer the second half of 4499 §4 (which arm the atom comes out of if the ion moves).
+   - Mark TODO-4499-c "answered in part (first half; the second half stands with TODO-4500-c)".
+   - TODO-4498-b stays open, re-scoped rather than "answered", because 4500-b and -c are carried and his answer is hedged.
+   - TODO-4498-c "met in form" is ambiguous; say "stays open, re-scoped to TODO-4500-b".
+   - In §7, change "Agreed" to "His answer (hedged): …".
+
+7. **The "only the core's arm leaves a mark" rule is too strong (§2 bullet 1; §6).** By his own answer, a charged particle in the other arm moves the ion by DI-bits. A long-range probe in arm B can be kicked readably by a core in arm A, and that is also standard physics. Restate the rule as: "the ion's final state depends only on the core's path, through DI-bits, never on the arcs." The QM correlation in 4498 §3 (record in B means exit by B) is for scatterers localized in B.
+
+8. **§3, the ledger paragraph.**
+   - "As the DP-Sea disturbance he names … carries momentum" states as CPP fact something he did not say. He names the "correlation waves" as separating at light speed, not as carrying momentum. Make it a condition: "provided the disturbance in transit carries momentum, as a light pulse does, which his 'correlation waves (photons/Disturbance in the DP Sea)' would have to do (Claude's statement)."
+   - State that on the ledger reading the pair 1+2's own sum does change. Only the group total is kept at every Moment. This narrows his "never a Moment … out of absolute equilibrium" from two points to the whole group, and the reading should say so.
+   - "The reading that matches his own 'the Nexus-Tensor transmits no momentum'" stretches a sentence he wrote about the ion over to the distant pair. Add: "his pair sentence, 'keeps the net momentum of the two particles exactly unchanged … To zero instantly', reads more naturally as a transfer." §7 says this; §3, the title and §6 should too.
+
+9. **§3, the transfer reading.**
+   - Add the strongest version: a transfer that takes the momentum from 1 or 3 rather than creating it conserves the total, but still signals. So no-signalling is the objection that holds against every version.
+   - "The primal balance stands on either reading" contradicts the first bullet, because the transfer reading adds momentum. Suggested: "On the ledger reading the primal balance stands with no instant correction needed."
+   - "Entanglement then is not what enforces conservation; it is the record conservation leaves" reverses his "maintained through all time by the entanglement mechanism". It must be marked as Claude's statement in §7 and said in §6.
+
+10. **Paste disclosure (founders_voice 4500 heading).** His paste differs from 4499 §4 in more than the two places listed:
+    - "a tiny push" for "a very small push"
+    - "When that arm's arcs pass it" for "When the arcs of that arm pass it"
+    - "out of: the ion's arm" for "out of, the ion's arm"
+    - "held in a trap" dropped
+
+    Suggested: "which differs from 4499 §4 as filed in wording throughout (lead-in 'My question for you:'; 'Put a single ion in a trap' for 'Replace the gas … by a single ion held in a trap'; 'a tiny push' for 'a very small push'; 'that arm's arcs' for 'the arcs of that arm'; a colon for a comma before 'the ion's arm')". 4499 has no "Plain Language summary" section, so the disclosure should say the summary was chat-only. The founders_voice title also drops his hedge: "the DP-Arcs Leave No Net Momentum …" should read "He Thinks the DP-Arcs Leave …".
+
+11. **§6 reply.**
+    - Drop "settles it in the strongest way". It is an importance label and an overclaim.
+    - Drop "That agrees with standard physics", or make it conditional: "If the passage also leaves no displacement or oscillation in the ion, that agrees with standard physics."
+    - Add one sentence each on what stays open: his aligned-at-measurement exception, and the one-arm phase shift (Schmiedmayer; Ekstrom).
+    - Add: "On this reading entanglement is the record conservation leaves, not what enforces it."
+    - No "plainly"/"honestly" found.
+
+12. **Todolist.** There is no 4500 entry yet. Write it in the same patch, with:
+    - the new items 4500-a…-e, plus the residual-state condition from change 2;
+    - the corrected statuses: 4499-a re-scoped, 4499-c answered in part, 4498-b and 4498-c open and re-scoped;
+    - the re-scopes of 4499-b and 4496-d;
+    - the full carried list.
+
+    The carried list is otherwise complete against 4499 §5: nothing is dropped. Run `code/deferral_gate.py`.
+
+## Optional notes
+
+- **The §4 question is fair and physical, and it tests the convenient branch:** a "yes" is the transfer branch. It would also test the total-momentum point if it added: "If it does, where does that momentum come from: particle 1, particle 3, or nowhere? And could someone watching only particle 2 tell, at that Moment, that particle 1 was struck?" "Change speed" could become "change its motion", since a change of direction counts.
+- **The rate statement** ("readable kicks in B at arm B's weight times the single-path rate") is correct for localized weak scattering. Note that it presumes the core's arm is chosen with probability equal to the arm's weight, which is the Born rule, and that it does not cover long-range probes (change 7).
+- **Scale for change 2:** a sodium atom at 1000 m/s passes the ion in about a nanosecond, against a trap period of about a microsecond. In that impulsive limit, zero net impulse gives near-zero excitation. So the gap is real but may be small in practice; a script could bound it.
+- **Dropped quotes:** §1 omits his "This produces a net conservation of momentum" and his framing "whether the net momentum is transmitted … through the entanglement accounting of the Nexus Tensor or DI-bit messaging". The second is the axis of his whole ion answer and is worth quoting.
+
+Sources: [scilit record for Ekstrom et al. 1995](https://scilit.com/publications/d2c0d17e1826173c06374a09c06615d1); [arXiv 0711.1419 bibliography (Schmiedmayer et al., PRL 74, 1043)](https://ar5iv.labs.arxiv.org/html/0711.1419); [Penn State record](https://pure.psu.edu/en/publications/index-of-refraction-of-noble-gases-for-sodium-matter-waves/); [Chapman lab PDF](https://chapmanlabs.gatech.edu/papers/atom_ifm_prl95.pdf).
+
+### Claude's response
+
+All twelve required changes taken in; the reading was rewritten. (1) the sway attributed to the charged particle (his) and the arcs' sway marked as Claude's reading, with the 4498 tension and 4499 §3's revised inference stated; (2) residual-state condition added as TODO-4500-f, TODO-4499-a re-scoped and kept open; (3) both citations given in full, Schmiedmayer without a title (not confirmed), forward scattering and loss separated; (4) potential −αq²/2r⁴, force 1/r⁵, his 1/r³ right for polar molecules; (5) collision-disperses cited to 4491 §1; (6) hedge kept, "Possibly …" quoted, TODO-4499-c answered in part, TODO-4498-b and -c open and re-scoped, §7 "His answer (hedged)"; (7) rule restated as "the ion's final state depends only on the core's path, through DI-bits, never on the arcs"; (8) momentum in transit made a condition, the pair's own sum changing stated, the transfer reading named as the more natural reading of his words in the title, §3 and §6; (9) the take-from-1-or-3 version added, no-signalling named as the objection against every version, primal-balance sentence corrected, "record not enforcer" marked as Claude's in §7 and said in §6; (10) founder-file disclosure and title corrected; (11) §6 rewritten as suggested; (12) todolist entry written, deferral gate run. All four optional notes taken in: the §4 question extended and "change its motion" used; the Born-rule presumption and the long-range exclusion stated; the sudden-limit scale added in §2; both dropped quotes added to §1.
