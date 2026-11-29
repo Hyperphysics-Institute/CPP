@@ -1182,3 +1182,67 @@ Sources: [Shalm et al. arXiv:1511.03189](https://arxiv.org/abs/1511.03189v2); [W
 ### Claude's response
 
 All ten required changes taken in as suggested (1: Bancal/Barnea restricted to three or more parties, with full citations; 2: Shalm's adjusted p-value added, with a note that freedom of choice is not closed in full; 3: §6 "detection and locality loopholes closed together"; 4: the conditional polarization change stated, no exchange with the distant photon, §6 clause added; 5: pilot wave keeps momentum only on average, in §3 and §6; 6: "proposal"/"proposes" in title, §3 and §5, and the "on the distant photon" ambiguity noted; 7: §4 rewritten to offer both branches; 8: TODO-4500-e kept open for the colliding pair; 9: bare-ledger costs carried, and the same-predictions sentence added to §3; 10: TODO-4364-PREFFRAME re-scoped). Optional: script matrix renamed `s3` with a corrected comment and part 2 folded into the PASS test (output unchanged). Kwiat et al. not added (not checked this patch). The interim chat reply's "closed the main loopholes" and its §4 question are corrected in the delivery reply.
+
+## Patch 4502 — Independent critic (fresh context; read the 4502 reading, founder file and script, ran the script, checked against 4501, theorem-registry.md, axiom-registry.md R-A4-JOBS, todolist.md and the 4501 review)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** I edited nothing.
+
+**Script.** `4502_why_no_code.py` runs and prints PASS. Its output matches the table pasted in §2 line for line. The physics is correct for |ψ⁻⟩:
+- Bob's conditional state is pure and linear, at right angles to Alice's result.
+- Bob's state averaged over her results is I/2 for every axis Alice picks, and also when she does not measure.
+- If Alice could force her result, Bob's rate would be 0 or 1.
+- The no-cloning claim and the claim that "no measurement on his photon alone separates" the two mixtures are both correct, because the density matrices are identical.
+- The claim that a chosen result would signal is correct.
+
+**Required changes**
+
+1. **The ±x "correction" (title, §2 third bullet, §6, §7) is wrong and should be removed.** In his sentence, "set your polarizer locally to the x or y axis" is the axis choice, and "−x or +x" names the two results of a measurement along that axis. That is the repo's own ±1 notation: THEO-QM-5 writes "P(A=+1)". He did not claim that +x and −x are different polarizations. Replace the correction with a note on notation, for example: "In the notation of THEO-QM-5 the two results are +1 (pass) and −1 (blocked); I read your '+x or −x' that way. For a polarizer, the −1 result means the photon left polarized along y." In §6, replace "One small correction…" with "I read your '+x or −x' as the two results, pass and blocked." Remove "A Small Correction…" from the title.
+
+2. **"This is his mechanism for TODO-4501-a, completed" (§2 end) and "TODO-4501-a answered in his terms" (§5) overclaim.**
+   - He did not give a mechanism. He accepted Claude's 4501 point ("The answer you just gave was that the polarization of the photon locally is random").
+   - The axis-averaging half is Claude's.
+   - Suggested §2 wording: "This answers TODO-4501-a in standard quantum mechanics (Claude's statement; he takes up the randomness half): …"
+   - In CPP the condition is met only if the Nexus update reproduces the conditional state with Born-rule random results. That is what TODO-4502-a now asks.
+   - §5 status: "TODO-4501-a answered in part (standard QM, §2; for CPP it rests on TODO-4502-a)."
+
+3. **The momentum analogue in TODO-4501-a is dropped.** The todolist 4501 entry includes "the momentum analogue for 4500 §4's pair" in 4501-a, and it joins TODO-4500-e. If 4501-a is marked answered, that clause is lost (a D-9 violation). In §5 under TODO-4500-e, change "the photon case answered by TODO-4501-a and -b" to "the photon case answered by TODO-4501-a (in part) and -b; TODO-4501-a's momentum analogue for the colliding pair carried here, open." Then run `deferral_gate.py`.
+
+4. **§7 "Agreed: why no code: the local result is random (his statement; standard)" misattributes the statement.** It is Claude's 4501 statement, which he quotes back ("The answer you just gave…"). Change to "(Claude's 4501 statement, which he takes up; standard)." Make the same fix to the "Why no code" extraction in the founders_voice file, which presents Claude's point as his. Either relabel it "his restatement of Claude's 4501 point", or leave it as a quote (it is a quote) and fix only the reading.
+
+5. **§2 "because Alice did not know either" is false, and §6 "because she could not choose it" is a non sequitur.** Alice knows her result once she has measured. Bob cannot tell which way his photon turned because:
+   - one measurement of a single photon cannot find its polarization, and
+   - Alice's result reaches him at light speed or slower.
+
+   Suggested §2 wording: "But Bob cannot tell which of the two it turned to: one measurement of one photon cannot find its polarization, and Alice's result reaches him no faster than light. She could not choose it, so no code rides on it." Suggested §6 wording: "…but he cannot tell which without her result, and she could not choose it."
+
+6. **§2 "Two additions:" is followed by three bullets.** After change 1, either keep two bullets plus a notation note, or write "Two additions and a note on notation:".
+
+7. **§3, attribution to R-A4-JOBS.** The registry says the shared vector is "the joint record of connected CPs", and 4489 says it is returned "as each CP's input". "Decides what happens when Bob's photon meets his polarizer" goes beyond that wording. Suggested: "the Nexus updates the shared vector and returns it each Moment as each CP's input (R-A4-JOBS; 4489), so it enters what Bob's photon does at his polarizer."
+
+8. **§3 does not read his tautology fairly.** His sentence is "a record in a register that does not reflect reality is invisible to reality". Carried through, it is an argument that the R-A4-JOBS record has effects, so it is part of reality, so "record changes" and "photon turns" are one event. That is §3's own conclusion. §3 instead casts his argument as merely choosing a description. Suggested replacement for the last sentence: "Carried through, his argument says the same: a record that acts is part of reality, so in CPP the record changing and Bob's photon turning are one event, described two ways. An experiment would separate them only if Bob's photon held a state apart from the shared vector that could be read before it met the polarizer; no experiment does." The claim that "no experiment separates them" is correct as long as both readings reproduce quantum statistics, which 4501 §3 already stipulates.
+
+9. **§5, TODO-4502-a: "no-signalling in his picture rests on…" overclaims.** It is standard QM, and whether it holds in CPP is the open part. Suggested: "no-signalling in standard QM rests on…; whether CPP's Nexus update gives Alice's result that randomness, and what decides a single run (§4)…"
+
+10. **§2 "He has it." and §6 "You have it."** He asked "What do you think?" about a point he took from Claude. A plain yes fits his voice rules better and carries no assessment. Use "Right." in §2 and "Yes." in §6.
+
+**Optional notes**
+- His literal proposal was to choose the x or the y axis as the code. It fails trivially: 0° and 90° are the same measurement with pass and blocked swapped, so even the set of conditional states Bob's photon can end in ({0°, 90°}) is the same. One sentence in §2 or §6 would answer the case he actually posed, before the 0°/45° case.
+- Script: part 1's angles and purities and three of the four part-3 entries are printed but not folded into `ok`. Checking them would make PASS cover the table.
+- §4 is physical, non-leading, and follows the thread from the randomness. It does not ask whether his "something actually changes" intends a difference an experiment could find, which §7 raises. You could add: "…and is that the same thing as the Nexus updating the pair's shared record, or something more?" That is acceptable, but not required.
+- §5 carried list: TODO-4497-d was re-scoped at 4501 and should read "(as re-scoped at 4501)", like TODO-4364-PREFFRAME.
+- The paste disclosure is consistent: the summary he quoted ends with the 4501 §4 question in short form ("whether the far photon actually turns, or only the Nexus's record"), and 4501 has no PL section. I could not check the chat summary itself.
+- §6 voice: no "plainly", "honestly" or "at all", no importance labels, and no emphasis words, apart from change 10.
+
+**Plain Language summary:** The physics is right, and the script output matches the table. The fixes needed:
+- The "+x or −x" correction should go: he was naming the two results, in the notation the repo itself uses.
+- The draft credits him with a mechanism he did not give; he agreed with Claude's point.
+- One sentence wrongly says Alice does not know her own result.
+- An owed item, the momentum version of the no-signal condition, would be lost when TODO-4501-a is closed.
+- His "a record outside reality is invisible" argument supports Claude's conclusion more than the draft admits.
+- "You have it" should be a plain "Yes."
+
+### Claude's response
+
+All ten required changes taken in as suggested (1: the ±x correction removed from title, §2, §6 and §7, replaced by a notation note; 2: TODO-4501-a answered in part, in standard quantum mechanics, resting in CPP on TODO-4502-a; 3: TODO-4501-a's momentum analogue carried under TODO-4500-e; 4: "why no code" attributed to Claude's 4501 statement in §7 and labelled his restatement in the founder file; 5: the Alice-did-not-know sentence and the §6 non sequitur fixed; 6: "Two additions and a note on notation"; 7: R-A4-JOBS wording as the registry and 4489 give it; 8: his tautology read through to its conclusion, in §3, §6 and the title; 9: TODO-4502-a reworded; 10: "Right." and "Yes."). Optional: his x-or-y case answered in §2 and §6; script part 1 and part 3 folded into PASS (output unchanged); TODO-4497-d marked as re-scoped at 4501. The §4 addition was not made: §4 is kept to the source of the randomness.
