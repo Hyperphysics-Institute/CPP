@@ -1107,3 +1107,78 @@ Sources: [scilit record for Ekstrom et al. 1995](https://scilit.com/publications
 ### Claude's response
 
 All twelve required changes taken in; the reading was rewritten. (1) the sway attributed to the charged particle (his) and the arcs' sway marked as Claude's reading, with the 4498 tension and 4499 §3's revised inference stated; (2) residual-state condition added as TODO-4500-f, TODO-4499-a re-scoped and kept open; (3) both citations given in full, Schmiedmayer without a title (not confirmed), forward scattering and loss separated; (4) potential −αq²/2r⁴, force 1/r⁵, his 1/r³ right for polar molecules; (5) collision-disperses cited to 4491 §1; (6) hedge kept, "Possibly …" quoted, TODO-4499-c answered in part, TODO-4498-b and -c open and re-scoped, §7 "His answer (hedged)"; (7) rule restated as "the ion's final state depends only on the core's path, through DI-bits, never on the arcs"; (8) momentum in transit made a condition, the pair's own sum changing stated, the transfer reading named as the more natural reading of his words in the title, §3 and §6; (9) the take-from-1-or-3 version added, no-signalling named as the objection against every version, primal-balance sentence corrected, "record not enforcer" marked as Claude's in §7 and said in §6; (10) founder-file disclosure and title corrected; (11) §6 rewritten as suggested; (12) todolist entry written, deferral gate run. All four optional notes taken in: the §4 question extended and "change its motion" used; the Born-rule presumption and the long-range exclusion stated; the sudden-limit scale added in §2; both dropped quotes added to §1.
+
+## Patch 4501 — Independent critic (fresh context; read the 4501 reading, founder file and script, ran the script, checked against 4497, 4500, theorem-registry.md, todolist.md and the website archive; read Weihs et al. and the Shalm et al. abstract)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** I made no edits. The script runs and prints PASS, and its output matches the table pasted in §2 line for line. The standard-physics content is mostly correct. The changes I require are on four points: two places where the physics is stated too broadly, two places where the founder's position is overstated, one place where §4 and §7 disagree, and the TODO-4500-e bookkeeping.
+
+**Citations checked against the primary sources**
+- Weihs et al., PRL 81, 5039 (1998), full text read: S = 2.73 ± 0.02, about 30 standard deviations "assuming only statistical errors", 400 m, 351 nm pump on type-II BBO. All correct.
+- Shalm et al., PRL 115, 250402, abstract read: "p-values as small as 5.9×10⁻⁹", and "our smallest adjusted p-value is 2.3×10⁻⁷". The 5.9×10⁻⁹ figure is real but it is the unadjusted one.
+- Giustina et al., PRL 115, 250401: correct as cited. I did not fetch it.
+- "Closed the detection and locality loopholes together": accurate for both papers. Both also generated settings with spacelike-separated random number generators, which addresses setting independence relative to the source. Neither closes freedom-of-choice in full (superdeterminism stays open).
+
+**Physics checks that came out correct**
+- The type-II production description, and Weihs' 351 nm pump. Note that Shalm pumped at 775 nm, which is not UV; "often" covers this.
+- 90° at the polarizers versus antipodal points on the Poincaré sphere.
+- Joint pass rate ½sin²(a−b) for |ψ⁻⟩.
+- CHSH 2√2 at the angles used.
+- Matched-angle opposition alone admits a pre-set explanation. Even perfect anticorrelation at every matched angle can be reproduced by a local model.
+- The no-signalling marginals.
+- Bohm needing a preferred foliation (a preferred "now").
+- The Salart 2008 / Yin 2013 bound phrasing.
+- Script part 4: the matrix named `sz` is σ_y = [[0,−i],[i,0]], which is the circular (Stokes S₃) operator in the H/V basis. Used as photon helicity it is correct; only the name is misleading. The conditional result is zero because Bob's conditional state is linear.
+
+**Required changes**
+
+1. **§2, "The open question" bullet, the Bancal/Barnea clause.** Those results hold for correlations among three or more parties: Bancal et al., Nat. Phys. 8, 867 (2012), four parties; Barnea et al., PRA 88, 022123 (2013), three parties. Two-party correlations alone can be modelled by a finite-speed influence without signalling. Suggested wording: "and any finite speed, for correlations among three or more particles, would allow signals (Bancal et al. 2012, four parties; Barnea et al. 2013, three parties)".
+
+2. **§2, Shalm sentence.** Suggested wording: "Shalm et al. report p-values as small as 5.9 × 10⁻⁹ (2.3 × 10⁻⁷ after adjusting for setting predictability)."
+
+3. **§6, "with every major loophole closed in 2015".** This overclaims: freedom-of-choice / superdeterminism cannot be closed in full, and §2 itself lists superdeterminism as open. Replace with "with the detection and locality loopholes closed together in 2015".
+
+4. **§2, "No net momentum" bullet, last sentence ("Nothing in its mean momentum or spin changes").**
+   - The script computes no momentum, and its spin check covers only linear settings.
+   - Bob's conditional polarization does change: from unpolarized to linear at Alice's angle + 90°. That change is the "reorientation" under discussion, so saying "nothing changes" undercuts §3.
+   - Suggested wording: "Its conditional polarization becomes linear, at right angles to the near result, but its mean spin stays zero; averaged over the near results, nothing about it changes. Polarization measurement exchanges no momentum with the distant photon in standard quantum mechanics, so no cancellation is needed."
+   - §6 "You're right that no net momentum is produced" then needs a matching clause, because his stated reason (the two field orientations cancel) is not the standard one. Suggested addition: "— though in the standard account nothing is exchanged with the distant photon, so there is nothing to cancel."
+
+5. **§3, "It is the pilot-wave family's answer, and it carries that family's cost".** In Bohmian mechanics the actual particles' momenta are not conserved run by run; only the averages over many runs are. A distant particle's velocity does change at once, with no compensating balance. So pilot wave does not keep his "bookkeeping straight" per run. Suggested addition: "— with one difference: Bohm's pilot wave keeps momentum only on average, not run by run, so his 'bookkeeping kept straight' at each reorientation is more than the pilot wave gives." Mirror this in §6 after "the one Bohm's pilot wave gives".
+
+6. **The reading overstates his position.** He wrote "This suggests…", "doesn't seem accidental, suggesting…", and asked "or is this the big open question in physics?". He proposed and asked; he did not hold a position.
+   - §3: "he holds that something happens, at once" → "he proposes that something happens, at once".
+   - §5, TODO-4500-a re-scope: "his choice is the third" → "his proposal is the third".
+   - The title: "His Choice Is a Third Reading" → "His Proposal Is a Third Reading".
+   - §3 mapping, first bullet: his sentence reads "the E and B fields on the distant photon as detected/forced by the measurement". That sentence is ambiguous: "distant" may be a slip for "near". Add after the quotation: "(his 'on the distant photon' read as the near photon's fields; §4 does not depend on which)".
+
+7. **§4 and §7 disagree, and §4 leads.** §7 says his "causal force" and "detected/forced" could mean a push that shows locally, "and §4 asks". But §4 presupposes the convenient branch ("If the Nexus turns Bob's photon … what keeps it from ever changing how many…"). It never offers the alternative that Bob's photon itself is not changed and only the pair's shared record is. Suggested §4 wording: "Bob keeps his polarizer fixed and counts how many photons pass. Whatever Alice does — measures at any angle, or does not measure — half of Bob's photons pass. At the Moment Alice measures, does Bob's photon itself turn, or does only the record the Nexus keeps of the pair change, with Bob's photon left as it was until it meets his polarizer? If it turns, what about that turning keeps it from ever changing how many of Bob's photons get through?"
+
+8. **§5, TODO-4500-e is "answered in part" but its remainder is nowhere.** He answered in photon-polarization terms. The colliding-pair momentum case in 4500 §4 (does particle 2's motion change; from particle 1, particle 3, or nowhere) is not answered for particles. The open remainder needs a home or it is lost, which the D-9 deferral rule forbids. Add to §5 under Re-scoped: "**TODO-4500-e** stays open for the colliding pair's momentum (his answer was given for photon polarization); joined by TODO-4501-b and TODO-4501-a's momentum analogue." Carry it into the todolist 4501 entry and run `deferral_gate.py`.
+
+9. **§5, TODO-4500-a re-scope drops content.**
+   - The 4500 entry also carried the ledger reading's costs: the pair's own sum changes, entanglement becomes the record rather than the enforcer, and the DP-Sea disturbance in transit must carry momentum. The re-scope keeps only the three readings. Append: "the 4500 costs of the bare-ledger reading (pair's own sum changes; record, not enforcer; DP-Sea disturbance in transit to carry momentum) carried."
+   - Also add one sentence in §3: the bare ledger and the instant influence with no local signature make the same predictions for every experiment, so they differ in interpretation, not in what can be measured. Without that sentence, "third reading" reads like a testable alternative.
+
+10. **§5, TODO-4364-PREFFRAME** appears in the header's "Bears on" line and in §3, but is not listed as re-scoped or carried. Add: "**TODO-4364-PREFFRAME** gains 4501's instant reorientation as a further reason a preferred 'now' is needed (§3)."
+
+**Optional notes**
+- Script: rename `sz` to `s3` (or `hel`) and fix its comment: it is σ_y in the H/V basis. Fold part 2's agreement with sin²/2 into `ok`; right now it is printed but not checked.
+- §2 "Production": "neither photon's polarization is set" is fine. Optionally add Kwiat et al., PRL 75, 4337 (1995) as the type-II source of the cone-crossing description.
+- Fidelity of the founder file: the paste disclosure is accurate against 4500 §4 as filed (the lead-in, the colon, the question mark and "And could" all check). The only further difference is that 4500 §4 is bold, and markdown bold is not typography as sent, so it is fine as is.
+- §6 voice check: no "plainly", no "honestly", no labels of importance, no emphasis words. "largely" and "Mostly yes" are scope qualifiers and acceptable.
+- §2: "If the influence travels at a finite speed … so an influence account needs it at once in some frame" depends on change 1. Once qualified, it stands.
+
+Sources: [Shalm et al. arXiv:1511.03189](https://arxiv.org/abs/1511.03189v2); [Weihs et al. arXiv:quant-ph/9810080](https://arxiv.org/abs/quant-ph/9810080), [full text](https://arxiv.org/pdf/quant-ph/9810080).
+
+**Plain Language summary:** The draft mostly gets the physics and the citations right, and the script's numbers match what is pasted. The fixes it needs:
+- Two physics claims need narrower wording: the finite-speed results need three or more particles, and the 2015 experiments did not close every loophole.
+- It treats Thomas's tentative suggestion as a settled position.
+- The question to him quietly assumes the answer Claude prefers.
+- It shouldn't call his idea the pilot-wave answer without saying that pilot wave balances momentum only on average, not on each run.
+- One open item from the previous patch would be lost unless it is written back into the to-do list.
+
+### Claude's response
+
+All ten required changes taken in as suggested (1: Bancal/Barnea restricted to three or more parties, with full citations; 2: Shalm's adjusted p-value added, with a note that freedom of choice is not closed in full; 3: §6 "detection and locality loopholes closed together"; 4: the conditional polarization change stated, no exchange with the distant photon, §6 clause added; 5: pilot wave keeps momentum only on average, in §3 and §6; 6: "proposal"/"proposes" in title, §3 and §5, and the "on the distant photon" ambiguity noted; 7: §4 rewritten to offer both branches; 8: TODO-4500-e kept open for the colliding pair; 9: bare-ledger costs carried, and the same-predictions sentence added to §3; 10: TODO-4364-PREFFRAME re-scoped). Optional: script matrix renamed `s3` with a corrected comment and part 2 folded into the PASS test (output unchanged). Kwiat et al. not added (not checked this patch). The interim chat reply's "closed the main loopholes" and its §4 question are corrected in the delivery reply.
