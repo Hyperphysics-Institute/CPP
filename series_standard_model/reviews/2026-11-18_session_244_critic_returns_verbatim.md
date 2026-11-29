@@ -1246,3 +1246,68 @@ All ten required changes taken in as suggested (1: Bancal/Barnea restricted to t
 ### Claude's response
 
 All ten required changes taken in as suggested (1: the ±x correction removed from title, §2, §6 and §7, replaced by a notation note; 2: TODO-4501-a answered in part, in standard quantum mechanics, resting in CPP on TODO-4502-a; 3: TODO-4501-a's momentum analogue carried under TODO-4500-e; 4: "why no code" attributed to Claude's 4501 statement in §7 and labelled his restatement in the founder file; 5: the Alice-did-not-know sentence and the §6 non sequitur fixed; 6: "Two additions and a note on notation"; 7: R-A4-JOBS wording as the registry and 4489 give it; 8: his tautology read through to its conclusion, in §3, §6 and the title; 9: TODO-4502-a reworded; 10: "Right." and "Yes."). Optional: his x-or-y case answered in §2 and §6; script part 1 and part 3 folded into PASS (output unchanged); TODO-4497-d marked as re-scoped at 4501. The §4 addition was not made: §4 is kept to the source of the randomness.
+
+## Patch 4503 — Independent critic (fresh context; read the 4503 reading and founder file against 4502, the 4502 review section, founders_voice 4502 and todolist.md)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** I edited nothing.
+
+The physics is correct, and the carried list matches the todolist 4502 entry item for item. The changes below fix three things: the §2 verdict on the draft versus the critic goes too far, the strand "correction" corrects a sentence that is not wrong, and the TODO-4502-b status is wrong. The draft also misses the point his message makes.
+
+**Required changes**
+
+1. **§2 and the title: the record says more than his message does.** His "+x or −x" (4502: "you really don't know what the code is going to be -x or +x") named the two results of one measurement, as the critic said. He pictured those results as up-polarized and down-polarized, which is the draft's reading. So each reading caught half of his intent. Calling the critic's change 1 "wrong about his intent" overclaims.
+   - §2, replace "His message settles it: the draft's reading of his intent was right, and the critic's change 1 was wrong about his intent." with: "His message settles it: '+x or −x' named the two results, as the critic's change 1 read it, but he pictured those results as up- and down-polarized, as the draft read it. That is the error he names. The results of a polarizer are pass and blocked."
+   - Title, replace "So 4502's Draft Correction Was Right and the Critic's Reversal of It Was Wrong About His Intent" with "Naming the Two Results as Two Polarizations, an Error He Now Names".
+   - §5 "Answered here", first bullet: change it to match.
+
+2. **§2 needs to say whom "you" refers to.** He most likely never saw the draft. He received 4502 as delivered, after change 1, which said "I read your '+x or −x' as the two results, pass and blocked". In "You corrected that, not knowing my error in thought, and assumed I meant pass and not pass", the "corrected" and the "assumed" come from the same "you": the delivered 4502, which recast his notation as pass and not pass. It is not the draft's correction. Add to §2: "His 'you corrected that … and assumed I meant pass and not pass' refers to 4502 as delivered, which recast his '+x or −x' as pass and blocked. He did not see the draft."
+   - §6, "My first draft of 4502 read your '+x and −x' as up and down and corrected it; the reviewer changed that…": this can stay as disclosure. Do not word it as a reply to his "you corrected that".
+
+3. **The strand point is a clarification, not a correction (title, §3 first bullet, §6, §7).** His sentence says to turn the strands "in the direction that will allow the vertical E field to pass". It does not say which direction that is, so it is not wrong. No earlier founder file mentions strands, so there is no earlier wrong claim to correct either. The physics in §3 is right as written:
+   - H-sheet is iodine-doped stretched polyvinyl alcohol (PVA).
+   - The field along the chains drives currents and is absorbed.
+   - The pass axis is at right angles to the chains, and a wire grid works the same way.
+
+   Suggested changes:
+   - Title: "(With One Correction: …)" → "(With One Specification: …)".
+   - §3: "**A correction about the strands.**" → "**Which way the strands lie.**"
+   - §6: "with one correction:" → "and to add which way: a polarizer passes the field at right angles to its strands…"
+   - §7: "the pass-axis correction" → "the pass-axis specification".
+
+4. **§3 and §6 leave out the point his message makes.** Neither says that his intended code has already been answered and that he agrees with the answer. "I was trying to say that you could turn the polarizer at various degrees" is the axis-as-code scheme. 4502 §2's first addition ("The axis does not show either") rules it out, and his "distinguishable. But not by the far observer" accepts that.
+   - Add to §3, before "So the axis is Alice's choice": "His intended code, choosing the angle, is the case 4502 §2 answers: averaged over her random result, Bob's photon is the same for every angle. He agrees ('not by the far observer'). So the scheme he meant is closed, and what is left is the step Alice does not choose."
+   - Add to §6: "The code you meant, set by the angle, is the one that the far observer can't read, as you say."
+
+5. **§5, TODO-4502-b: "answered in part" is wrong.** He said the 4502 §4 question "isn't what I meant" and answered something else, how the axis is set. Nothing in the question was answered.
+   - Change to: "**TODO-4502-b** not answered: he explained his 4502 intent (the axis choice, set by turning the strands) instead; the single-run question is put again as 4503 §4 (TODO-4503-b), and TODO-4502-b is closed into it."
+   - The axis-setting statement can go under "Answered here" as his clarification of 4502.
+
+6. **§4 leads the answer toward the strands.** "What happens among the strands on a single run" places the deciding step in the polarizer's material. In CPP it may sit in the photon or in the Nexus update (R-A4-JOBS); TODO-4502-a and 4503-a ask exactly this. Otherwise the question is physical, fair, and focused on one run.
+   - Suggested: "In your picture, what happens on a single run — in the photon, among the strands, or in the Nexus's update of the pair — that sends the whole photon through, or takes the whole photon in?"
+
+**Optional notes**
+
+- TODO-4503-a and the re-scoped TODO-4502-a say nearly the same thing ("joins TODO-4502-a"). The single-photon form could live only as the re-scope of TODO-4502-a, with cos² added, so there are not two items for one question. If both stay, the deferral gate passes either way.
+- The carried list has "TODO-4500-a … -b, -c, -d, -e, -f". TODO-4500-e was re-scoped at 4502 (the photon case answered; the momentum analogue of TODO-4501-a carried there, open). Mark it "-e (as re-scoped at 4502)". The momentum clause is already kept through "TODO-4501-a (in part; its momentum analogue under TODO-4500-e)", so nothing is lost.
+- The citation is correct: Grangier, Roger and Aspect, Europhys. Lett. 1, 173 (1986), the anticorrelation of single photons at a beam splitter. §3 says "at a beam splitter", so it does not claim the experiment used a polarizer. A polarizing beam splitter would be the closer analogue, if one is wanted.
+- The remaining physics checks out:
+  - A single photon passes whole or is absorbed whole.
+  - For a photon arriving at 45° to the pass axis, each happens half the time; in general, cos²θ passes.
+  - Alice's photon passes half the time at every angle, because for |ψ⁻⟩ her photon on its own is fully unpolarized (I/2).
+  - "Polarized along the pass axis" after passing is correct.
+- §1 quotes his message faithfully, and the founder file's paste disclosure ("each half the time" against "half the time each"; the "My question for you:" lead-in) checks out against 4502 §4.
+- §6 voice: none of "plainly", "honestly", "at all", importance labels, emphasis words or flattery. "Thank you for setting the record straight" is acceptable. In "It doesn't yet answer", the word "yet" presumes he will answer; "It doesn't answer the question I was asking" is cleaner.
+
+**Plain Language summary:** The physics in 4503 is right. The fixes:
+- Both earlier readings of "+x or −x" were half right. He meant the two results of the measurement, but pictured them as up and down polarizations, so the critic was not simply wrong.
+- His "you corrected that" points to 4502 as he received it, not to the draft he never saw.
+- His sentence about the strands was not wrong, only unspecific, so it needs no "correction".
+- 4503 should say that the code he meant, set by the angle, is the one 4502 already ruled out, and he agrees.
+- The old question was not "answered in part"; it was put again.
+- The new question should not assume the answer lies in the strands.
+
+### Claude's response
+
+All six required changes taken in; the reading was rewritten (1: §2, title and §5 now record that each reading caught half of his intent; 2: "you" identified as 4502 as delivered; 3: "specification", not "correction", in title, §3, §6, §7; 4: the angle-as-code closure added to §3 and §6; 5: TODO-4502-b not answered, closed into the 4503 §4 question; 6: §4 leaves the photon, the strands and the Nexus update open). Optional: TODO-4503-a merged into the re-scope of TODO-4502-a with cos² added, the founder question now TODO-4503-a; TODO-4500-e marked as re-scoped at 4502; "yet" dropped from §6.
