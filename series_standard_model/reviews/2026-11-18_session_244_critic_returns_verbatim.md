@@ -1311,3 +1311,69 @@ The physics is correct, and the carried list matches the todolist 4502 entry ite
 ### Claude's response
 
 All six required changes taken in; the reading was rewritten (1: §2, title and §5 now record that each reading caught half of his intent; 2: "you" identified as 4502 as delivered; 3: "specification", not "correction", in title, §3, §6, §7; 4: the angle-as-code closure added to §3 and §6; 5: TODO-4502-b not answered, closed into the 4503 §4 question; 6: §4 leaves the photon, the strands and the Nexus update open). Optional: TODO-4503-a merged into the re-scope of TODO-4502-a with cos² added, the founder question now TODO-4503-a; TODO-4500-e marked as re-scoped at 4502; "yet" dropped from §6.
+
+## Patch 4504 — Independent critic (fresh context; read the 4504 reading and founder file against 4503, 4445, 4479, 4492, 4497, 4501, axiom-registry.md R-A4-JOBS and todolist.md)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** The quotes are accurate. The physics is mostly right. The TODO carry-forward list matches the 4503 entry word for word. There are eleven required changes and a few optional notes.
+
+**Required changes**
+
+1. **§2 bullet 1 attributes "one Nexus update" to him.** The text "absorption takes the whole group at once, in one Nexus update (R-A4-JOBS; 4492's cohort…)" is Claude's reading. He only said the question bears on "the function of the Nexus tensor and how that precipitates the 'wavefunction collapse'" and that this part of his theory is "not elaborated fully".
+   - Suggested wording: "…absorption takes the whole group at once. Claude reads the 'at once' as one Nexus update (R-A4-JOBS; 4492's cohort updating together). He names the Nexus tensor's role in collapse as a part of his theory not yet elaborated."
+   - He also stated the entanglement as a conditional ("If the quantum of energy … is lost to the photon, then…"). Keep the "if" when paraphrasing it.
+
+2. **"matches 4479 and 4492" overstates what 4479 says.** 4479 §2 says he confirmed the per-quantum unit but not "gathering at once" item by item. His 4504 statement now supplies that item for absorption, and the record should say so.
+   - §7 Agreed, suggested wording: "the photon taken whole as one entangled quantum (his statement; 4479's per-quantum unit, his; it supplies, for absorption, the 'made and unmade whole' item 4479 §2 recorded as not yet confirmed; 4492's cohort updating together)."
+   - Make the same adjustment in §2 bullet 1.
+
+3. **His "KE" phrasing needs a standard-physics note** (§2, or a short added bullet in §3). In hydrogen, the electron's kinetic energy *rises* when it drops a shell: by the virial theorem KE = −E, so 2p→1s raises KE from 3.4 to 13.6 eV. The 10.2 eV photon comes from potential energy, which falls by 20.4 eV.
+   - Suggested wording: "Standard note: in a Coulomb orbit the electron's kinetic energy rises when it drops (virial theorem); the photon's energy comes from the potential energy, which falls by twice the photon's energy. Whether CPP's DP-arc accounting (4492's KE/DP-arc CPs) books it differently is not settled here."
+   - Add one clause to §6 as well.
+
+4. **The dipole-polarization match needs a qualifier** (§2 bullet 2, §6, §7). "An oscillating charge radiates light polarized along its line of motion" is right for a linear swing (Δm = 0). Lyman-α from 2p m = ±1 comes out circularly polarized along the axis, which 4445 §2 already noted. Add "for a linear swing; transitions that change the atom's spin direction give circular polarization (4445)."
+
+5. **§3 candidate rule: "in proportion to its field along them" gives the wrong power.** The field component along the strands goes as sin θ. The energy share goes as sin²θ. Change to "in proportion to the energy of its field along them (the square of that field)".
+
+6. **§3 entangled case: the Bell exclusion assumes measurement independence.** CPP has a superdeterminism series, and TODO-4502-a bears on it, so the assumption must be stated.
+   - Suggested wording: "…excludes outcomes fixed by local details on each side, provided the strand angles are independent of those details (the superdeterminism series takes up the alternative)."
+   - In §6, soften "has to enter" to "has to enter, unless the settings are tied to those details (superdeterminism)".
+   - Also note that for an entangled photon the share rule has no θ to work with until the partner's result sets one. The θ itself must then come from the joint state.
+
+7. **§3 pilot-wave citation.** Bohm's pilot wave has local details (positions) as input with a nonlocal guiding wave, which is stated correctly. For photons there is no standard Bohmian position variable, so write "as in Bohm's pilot wave for particles".
+
+8. **§5 TODO-4503-a status is ambiguous.** "Answered in part" never says whether TODO-4503-a stays open. Follow the 4503 precedent for TODO-4502-b. Suggested wording: "TODO-4503-a answered in part (wholeness, his group entity, §2); the decider is not answered and TODO-4503-a is closed into TODO-4504-b."
+
+9. **§4 does not test the convenient branch.** §7 names the share rule as the convenient branch, but §4 asks only *when* the outcome is settled, not what sets the odds. Add a neutral second part that does not offer the share rule:
+   - "And the odds change with the angle: at 45° half pass; turned to 30° from the pass axis, three in four pass. In your picture, what in the photon or the strands sets those odds?"
+   - Otherwise the question is fair, physical and non-leading. It offers both branches, before the strands and at the update.
+
+10. **"yet" presumes the answer is coming.**
+    - Title: change "It Does Not Yet Say What Makes…" to "It Does Not Say What Makes…".
+    - §6: change "What it doesn't yet say is what decides" to "What it doesn't say is what decides."
+
+11. **§6 must mark the share rule as Claude's and not derived**, so he does not read it as established. After "One rule that fits your language of shares:" insert "(my proposal, not derived from the DP picture)". After "photon by photon." add "but I have assumed it, not derived it."
+
+**Checks that passed**
+
+- **Quotes in §1 and the founders_voice extraction:** accurate against the verbatim message.
+- **Paste disclosure:** accurate. For completeness, add that the closing question reads "Is it something in the photon, …?".
+- **4445 numbers:** cited correctly (about 4 million cycles, 1.6 ns; 4445 lines 52–53 and 62).
+- **"Which you have advocated for because of the thin lines":** handled fairly. The text grounds the choice in measured linewidths, not in Claude's advocacy, and calls the single swing "a picture, not the process", which matches how he offered it ("easier to visualize").
+- **Share rule:** sin²/cos² for an ideal polarizer is correct. cos²θ is the Born rule, |⟨pass|ψ⟩|², for a pure linear-polarization state. That holds only for that case (see change 6 for the entangled case). The rule restates the Born rule in energy terms and explains nothing yet, which §7 already marks.
+- **Passed photon:** holds in standard terms. Full energy and frequency, polarization projected onto the pass axis, whole.
+- **Bell point restricted to the entangled case:** correct. For a single unentangled photon, Bell does not exclude a pre-set local detail, so §4's "already something different" branch is open there.
+- **Bookkeeping:** the carried-unchanged list and bearings match the 4503 todolist entry exactly. Nothing is dropped. The TODO-4502-a re-scope is consistent.
+- **Voice in §6:** no "plainly", "honestly", "at all", importance labels or flattery. "Your group entity explains" is agreement, not flattery, though "gives a reason for" would be more exact.
+
+**Optional notes**
+
+- He wrote "That, in turn, will be the photons that pass through the molecular threads/chains". This ties the polarization plane to passing and is not mentioned. A one-line mention in §1 would show the 45° case is exactly where his sentence stops deciding.
+- The "not elaborated fully" Nexus-tensor collapse role is a deferral he named himself. Consider recording it under TODO-4504-b, or as a bearing on 4478 (j), the proposal road for the group entity. That keeps it in `todolist.md` (D-9).
+- The title's "That Explains Why the Photon Is Never Divided" could read "Gives His Reason Why…", since it is a postulate, not a mechanism.
+- In §6, "the thin lines need a long train … as 4445 found" could say "as the measured linewidth shows", so the point rests on data rather than on 4445's authorship.
+
+### Claude's response
+
+All eleven required changes taken in; the reading was rewritten (1: "one Nexus update" marked as Claude's reading, his "if" kept, his not-yet-elaborated Nexus role recorded; 2: 4479 relation stated as supplying the "made and unmade whole" item; 3: the virial-theorem KE note added in §2 and §6, with TODO-4504-d; 4: polarization match qualified to a linear swing, circular case cited to 4445; 5: "energy of its field along them (the square of that field)"; 6: setting independence stated, superdeterminism named, θ from the joint state; 7: "Bohm's pilot wave for particles"; 8: TODO-4503-a closed into TODO-4504-b; 9: §4 gains the neutral odds question; 10: "yet" removed; 11: share rule marked as Claude's proposal, assumed not derived, in §6). All four optional notes taken in: his pass sentence added to §1; his named deferral recorded under TODO-4504-b with a bearing on 4478 (j); title "Gives His Reason Why"; §6 rests the linewidth point on measurement. The paste disclosure in the founder file now quotes his closing question.
