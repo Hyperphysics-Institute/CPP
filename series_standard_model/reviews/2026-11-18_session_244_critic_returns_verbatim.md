@@ -1377,3 +1377,66 @@ All six required changes taken in; the reading was rewritten (1: §2, title and 
 ### Claude's response
 
 All eleven required changes taken in; the reading was rewritten (1: "one Nexus update" marked as Claude's reading, his "if" kept, his not-yet-elaborated Nexus role recorded; 2: 4479 relation stated as supplying the "made and unmade whole" item; 3: the virial-theorem KE note added in §2 and §6, with TODO-4504-d; 4: polarization match qualified to a linear swing, circular case cited to 4445; 5: "energy of its field along them (the square of that field)"; 6: setting independence stated, superdeterminism named, θ from the joint state; 7: "Bohm's pilot wave for particles"; 8: TODO-4503-a closed into TODO-4504-b; 9: §4 gains the neutral odds question; 10: "yet" removed; 11: share rule marked as Claude's proposal, assumed not derived, in §6). All four optional notes taken in: his pass sentence added to §1; his named deferral recorded under TODO-4504-b with a bearing on 4478 (j); title "Gives His Reason Why"; §6 rests the linewidth point on measurement. The paste disclosure in the founder file now quotes his closing question.
+
+## Patch 4505 — Independent critic (fresh context; read the 4505 reading, founder file and script, ran the script, checked against 4501, 4502, 4504, R-A4-JOBS, the superdeterminism series and todolist.md)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** The physics is correct and the script runs. I ran it with python3 and got PASS, and the output matches the pasted table digit for digit. Nine changes are required: they deal with overstatement, attribution, one missing model condition, and TODO bookkeeping.
+
+**Physics checked (no problems found)**
+- Model A is correct for a single pass.
+- Model B is Bell's linear model, E = −(1 − |a−b|/45°). Its E values (−1, −0.5, 0, +0.5, +1) and S = 2.00 are correct. The quantum values of 2.828 and Weihs 1998's 2.73 ± 0.02 are also correct.
+- Part C's maximum over the 16 deterministic tables is correctly 2.
+- Both Valentini citations are correct. Phys. Lett. A 156, 5 (1991) is "Signal-locality, uncertainty and the subquantum H-theorem I". Phys. Lett. A 297, 273 (2002) is "Signal-locality in hidden-variables theories".
+- The description of the pilot wave is acceptable as an analogy for particles.
+
+**Required changes**
+
+1. **§3, second bullet, "No rule of that kind does better".** The 16-table check alone covers only deterministic rules. Add the step that covers mixtures and stochastic rules, and state the assumption, as 4504 §3 did. Suggested wording: "No rule of that kind does better: over all sixteen ways of fixing the four outcomes in advance the largest S is 2 (script, part C), and any spread of hidden details, or any local chance, is a mixture of these sixteen, so its S is at most 2 as well — provided the details are independent of the angles later chosen."
+
+2. **§3, first bullet: the condition after a pass (sequential polarizers).**
+   - Model A needs a stated condition for what happens after a photon passes. Turning the photon to the pass axis already makes a second polarizer on the same axis certain, since cos²0 = 1, so no reset is needed for that case.
+   - But if λ is kept, intermediate angles come out wrong. I checked this: a photon passed at 30° then meets a 45° polarizer, and it passes 0.667 of the time instead of 0.5.
+   - Add: "For this to hold through a series of polarizers, the photon that passes must leave turned to the pass axis and with its detail spread afresh (for instance, because part of the detail belongs to the next strands); if it kept its λ, a photon passed at 30° would pass a following polarizer at 45° two times in three, not one in two." This ties into TODO-4504-c. Add a matching clause to TODO-4504-a as re-scoped.
+
+3. **§3, "The detail must stay out of reach": the read/prepare logic.** Reading the detail lets Alice predict her result, not choose it. Suggested wording: "If Alice could prepare the fine detail of her photon, she could choose her result, and 4502 §2 showed that a chosen result would signal to Bob; if the details could be read, Bob could tell from his outcomes which angle Alice chose."
+
+4. **§3, "not only in practice, or a future instrument could signal" (and §6, "in principle").** As written, this presents no-signalling as fixed. Valentini himself treats non-equilibrium as a possible physical fact that would allow signalling, not as a contradiction. Reword as a fork: "So 'randomness is an illusion of complexity' must come with 'and the complexity cannot be controlled or seen' — in principle, if CPP holds that no signal outruns light; if only in practice, CPP predicts, as Valentini does, that an instrument able to read the detail could signal." Also soften "any other spread would allow signals" to "spreads other than the Born-rule one would in general allow signals". Change §6 to match, and either reword TODO-4505-b to "in principle (or CPP accepts the Valentini prediction)" or add the fork to it.
+
+5. **§2, fidelity.**
+   - "The outcome is determined" is stronger than his words. He wrote "could have cause", and his last sentence speaks of "probability … becomes more likely". Suggested wording: "Of 4504 §4's two branches he takes the first ('could have cause'; tied to his 'illusion of randomness'): …; in his account the outcome is set by that detail, and the randomness is the look of complexity we cannot see."
+   - Quote his angle rather than paraphrasing it: "the molecular strands move progressively off the chain axis vs DP-arc plane". This applies to §2 and to the TODO-4504-b answer in §5.
+   - Add one sentence: "He did not address entangled pairs; §3's entangled analysis is Claude's, restating 4504 §3 with a script." The title and §3 now read as if the entangled result follows from his reply.
+
+6. **Header, "Reads against", the essay-draft quote.** "Where his position was written as" hides that Claude wrote the wording. The draft is also not in the repo: I found the phrase only in 4505 itself. Suggested wording: "his essay draft of 1–2 December 2026 (separate chat, not filed in the repo), where his position appears in wording Claude drafted and he approved: …".
+
+7. **§5: TODO-4504-b's status is unclear and parts of it are dropped.**
+   - State the disposition: "TODO-4504-b closed: single-photon decider answered (before the strands); the proportions go to TODO-4504-a; the entangled decider, his not-yet-elaborated Nexus-tensor role in collapse, and the bearing on 4478 (j) go to TODO-4505-a."
+   - As written, the Nexus-tensor role and the 4478 (j) bearing are carried nowhere.
+   - Also note that TODO-4505-a's Bell content was already in TODO-4504-b and 4504 §3. Mark it "carried from 4504-b, now with script".
+
+8. **§5, TODO-4504-a re-scope drops content.** Keep the share rule as a candidate for the spread and keep "for entangled photons θ must come from the joint state". Suggested wording: "TODO-4504-a … becomes: why the fine detail is spread so the pass fraction is exactly cos²θ (a deterministic rule can give it, script part A; the share rule of 4504 §3 is a candidate for the spread; the detail must be re-spread after a pass, §3); for entangled photons θ must come from the joint state."
+
+9. **§6, voice.** "In Bohm's theory that is exactly the condition" uses "exactly" for emphasis; change it to "that is the condition". The two other uses of "exactly" ("give the measured odds exactly", "exactly the cosine-squared law") are statements of exact agreement, which is content, so they can stay. The section has no "plainly", "honestly", "at all", importance labels, flattery or a presumptive "yet".
+
+**Optional notes**
+- **§4 question.** It is physical (coins tossed after the photons leave) and treats its two branches evenly. It leaves out §3's third way: the outcome is not fixed before the strands. He has set that branch aside, but for even-handedness you could end with: "…or does this case make you think the outcome is not set by the details after all?" Also, §4 says "In your picture each outcome is set by fine detail" where he wrote "could have"; "In your answer…" would be closer.
+- **Paste disclosure (founders_voice).** The disclosure is accurate except for one unlisted difference: "at 45° half pass;" in 4504 §4 as filed became "at 45° half pass," in his paste. Fold it into the last listed difference, for example "in ', and at 30° from the pass axis three in four pass' for '; turned to 30° from the pass axis, three in four pass'".
+- **§3 model B, "gets the matched-angle results right".** Clearer as "right at 0°, 45° and 90° apart".
+- **§6.** He replies from chat, so consider pasting the §4 question into the reply instead of "My question for you is in §4."
+- **Pilot wave.** In Bohm's theory the guiding wave changes with Alice's measurement interaction, including her setting, not with her "result" as such. "Which Alice's measurement updates at once" is more accurate.
+- **Header, "Bears on … TODO-4501-a".** §5 lists it only as carried unchanged; either say what bears on it or drop it from the header.
+- **Bookkeeping.** todolist.md has no 4505 entry yet, so it is owed in the same patch. `code/deferral_gate.py` could not be run here because there is no git repo; it needs to run before the format-patch.
+
+**Plain Language summary:** The math and the script are right. One photon's random-looking outcome can be decided by a hidden detail. For entangled pairs, details carried by each photon separately cannot match the experiments. The draft needs to:
+- not claim more firmness than Thomas expressed ("could have");
+- say that the essay wording was Claude's;
+- add a missing condition: a photon's hidden detail must be re-spread after it passes a polarizer, or a chain of polarizers gives the wrong odds;
+- correct the reasoning about reading versus setting the detail;
+- present "out of reach in principle" as a choice rather than a fixed rule;
+- keep track of the to-do items it currently loses.
+
+### Claude's response
+
+All nine required changes taken in as suggested (1: the mixture step and setting independence added; 2: the re-spread condition after a pass added, tied to TODO-4504-c and TODO-4504-a; 3: prepare/choose and read/tell separated; 4: "in principle" made a fork with the Valentini prediction, in §3, §6 and TODO-4505-b, and "in general" added; 5: "could have cause" quoted, his angle quoted, and a sentence that he did not address entangled pairs; 6: the essay wording marked as Claude's, approved by him, not in the repo; 7: TODO-4504-b closed with its parts routed, TODO-4505-a marked as carried from it; 8: TODO-4504-a re-scope keeps the share rule and the joint-state θ; 9: "exactly" removed from §6's Bohm sentence). Optional: §4 gains the third way and reads "In your answer"; the paste disclosure folds in the semicolon; model B's agreement stated as "at 0°, 45° and 90° apart"; "Alice's measurement updates"; header "Bears on" corrected. The §4 question is pasted into the chat reply; the filed §6 keeps its pointer.
