@@ -1499,3 +1499,67 @@ Nothing for memory.
 ### Claude's response
 
 All ten required changes taken in. (1) The script and §3 now compare (HV − VH)/√2 with (HH + VV)/√2, with a 90° rotator in Bob's arm; the script checks that both states have summed-helicity variance 0 and that the rotator commutes with helicity, and the table is re-pasted; the near-collinear geometry is stated, with the back-to-back case noted. (2) Title corrected. (3) §4 says "exchanges no spin with it on any run", and its closing asks what the plate changed in Bob's photon and how the change reaches the match. (4) §6 corrected. (5) §3 bullet 1 reworded. (6) TODO-4505-a answered in part; the "after the creation" clause quoted in §1; "not superdeterminism" marked as Claude's reading in §2 and §7. (7) The rest of TODO-4505-a carried as TODO-4506-c. (8) TODO-4505-b re-scoped to pairs. (9) The spacelike-separation condition added. (10) TODO-4506-b gains the bonded-reactivity-as-phase clause, and §3 says that it argues only against momentum balance as the whole account. Optional: the §7 convenient-branch note now names the "bonded reactivity" reading.
+
+## Patch 4507 — Independent critic (fresh context; read the 4507 reading, founder file and script, ran the script, against 4506 and todolist.md)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** The script runs and prints PASS, and its output matches the pasted table exactly. The core physics is correct. The required changes cover these things:
+- The Faraday effect is missing.
+- The time-delay wording needs tightening.
+- His "same" question is not answered head-on.
+- §4 now hands him the answer.
+- The paste disclosure claims more than can be checked.
+
+**Physics checks (correct as filed)**
+- **Rotation as a phase shift.** With R = (H+iV)/√2, rot(t) sends R to e^{-it}R and L to e^{+it}L. So the relative phase is 2t, and a 90° turn is π. Which hand gets called "right" is only a convention, and the conclusions don't depend on it.
+- **The two pair states in the circular basis.** ψ⁻ is proportional to (RL−LR) and φ⁺ to (RL+LR). The RR and LL terms are zero in both, so the spins are opposite on every run for near-collinear photons. For ψ⁻, Bob's photon ends up at a+90°; for φ⁺ it ends up at a, for real (linear) angles.
+- **The plate's effect on the pair.** A 90° rotation in Bob's arm turns the ψ⁻ form into i(RL+LR), which is φ⁺, for either sense of rotation. §3 bullet 3 is right.
+- **The materials.** Quartz (point group 32, spirals of tetrahedra along the c-axis) is correctly the structural case. Diamond is centrosymmetric, so it is inactive. Sugar is right as the molecular case.
+- **"Never turns one hand into the other / exchanges no spin."** This is right for a rotator. Optional contrast: a half-wave plate does turn R into L and passes 2ħ to the plate (Beth, 1936). 4506 cited "wave plates and rotators", so it is worth making clear that the no-spin claim belongs to the rotator only.
+
+**Required changes**
+
+1. **Faraday effect (§2 bullet 1, title, §6 para 1).** "Glass does not" and "the property is handedness, at the scale of the lattice or of the molecule" are given as the whole list. But glass in a magnetic field along the beam does turn polarization (the Faraday effect). That is also circular birefringence, so a Faraday rotator would turn ψ⁻ into φ⁺ just the same.
+   - §2, after "Glass, amorphous and unhanded, does not.", add: "unless a magnetic field is applied along the beam, which gives it a handedness (the Faraday effect)".
+   - Change the last sentence of that bullet to: "…at the scale of the lattice or of the molecule, or imposed by a magnetic field."
+   - In the title and §6 use "Glass on its own does nothing."
+   - Optional, and it answers his amorphous-or-regular question directly: "Quartz melted into glass (fused quartz) loses the effect; the handedness is in the crystal's arrangement, not in the SiO₂ units."
+
+2. **Time-delay wording (§4 and §6).** Circular birefringence is a difference in phase velocity (n_R ≠ n_L). A half-cycle shift in phase is not a half-period arrival delay of the photon; that would be set by the group index.
+   - §4: "one comes out half a cycle behind where it would have been" compares to an unstated reference, and only the relative phase matters. Replace with: "so the wave crests of one hand end up half a cycle behind those of the other."
+   - §6: replace "A 90° turn means one comes out half a cycle behind the other" with "A 90° turn means the crests of one hand end up half a cycle behind those of the other."
+   - §2: "slightly different speeds" should read "the crests of the two travel at slightly different speeds".
+
+3. **Fidelity to his second question (§3 and §6).** His "Are you saying that they are the same?" almost certainly comes from 4506's "same balance" / "same spin", which compared the two kinds of pair, not Alice's photon with Bob's.
+   - Add to the opening of §6 para 2: "In 4506, 'the same' compared the two kinds of pair with each other, not Alice's photon with Bob's."
+   - He also asked how the polarization angle relates to the spin direction, and the text never says this directly. Add to §3 and §6: "A photon's spin points along its direction of travel, right- or left-handed. It does not point along the polarization angle. A linearly polarized photon has no definite spin: it is half right-handed and half left-handed."
+
+4. **§4 leans and gives the answer.** With "lets the right-handed and left-handed parts through at slightly different speeds, so one comes out half a cycle behind… it changes neither part into the other", the question "what has the plate changed in Bob's photon?" is already answered in the standard account (the relative phase). 4506 §4 had avoided offering that. The framing should be stated openly, and the question should ask for his picture of it. Suggested §4:
+   > "The plate is a slice of handed quartz in Bob's path. In standard physics it changes only the timing between the right- and left-handed parts of Bob's photon: one hand's crests end up half a cycle behind the other's. It turns neither hand into the other, so the two photons' spins stay opposite. Before the plate, at matched angles, the two photons' polarizations come out at right angles; after it, parallel. In your picture, where in Bob's photon, or in the pair's record in the Nexus, does that timing live, and how does a change made on Bob's side alone reach the match between Alice's results and Bob's?"
+
+   Mentioning the Nexus is fair, because he named it in 4506. If it reads as leading, drop the "or in the pair's record in the Nexus" clause.
+
+5. **§7 (PD-008).** "It offers no answer" is no longer accurate. Use: "§4 states the standard account (a relative phase shift) as background and asks for his picture of it." Also mark the convenient branch, as 4506 §7 does: "The branch convenient to Claude is that the Nexus holds the pair's phase; §4 does not offer it as the answer." (If the Nexus clause is dropped from §4, adjust this wording to match.)
+
+6. **Paste disclosure (founders_voice/4507, line 6).** "and which differs from it in the comma after 'disagrees'" has two problems:
+   - "It" grammatically points back to 4506, which 4506 itself says does not file the summary.
+   - The comparison is against chat text that cannot be checked from the repo.
+
+   Use the 4502 precedent: "...is his paste of Claude's 4506 chat summary, which 4506 does not file as a section". Drop the clause about the difference. If you keep it, scope it: "as Claude recalls the chat text, it differs only in the comma after 'disagrees'; not checkable against the repo."
+
+7. **TODO bookkeeping.** The 4507 §5 carry-forward matches the 4506 entry, including the re-scoped 4500-a, 4364-PREFFRAME, 4496-d and 4505-b. TODO-4505-a is correctly dropped (its remainder is 4506-c). TODO-4506-a is carried, and its question is folded into the new TODO-4507-a. However:
+   - todolist.md has no 4507 entry yet. Add it in the same patch, with TODO-4507-a word for word, plus any new item from change 1 if you register the Faraday point.
+   - `code/deferral_gate.py` cannot run here. It calls `git log`, and /home/claude/CPP is not a git repository. Run it where git history exists.
+
+**Optional notes**
+- **"What turns polarization is handedness" (§2).** This is slightly too strong for crystals. Four non-chiral crystal classes (m, mm2, -4, -42m) can also be optically active, for example AgGaS₂. Either qualify it ("in liquids and in most crystals, handedness") or leave it, since quartz is the case at issue.
+- **"The two circular parts come out the same in number" (§2).** For a single photon, "in the same proportions" is clearer, and it assumes no circular dichroism (unequal absorption of the two hands).
+- **Voice.** §6 is clean: none of the barred words or labels appear. "Not just regular" is fine; "not merely regular" would match §2.
+- **§3 bullet 2.** "At every angle" holds for linear analyzer angles, which is what the script tests. It does not hold for elliptical settings, where φ⁺ gives the complex conjugate. No change is needed as worded.
+
+Nothing in this report comes from the user's memory beyond the voice rules you supplied.
+
+### Claude's response
+
+All seven required changes taken in (1: the Faraday effect added in §2, the title and §6, with fused quartz losing the effect; 2: "the crests … travel at slightly different speeds" and "the crests of one hand end up half a cycle behind those of the other" in §2, §4 and §6; 3: "the same" in 4506 identified as comparing the two kinds of pair, and spin along the direction of travel, not the polarization angle, stated in §3 and §6; 4: §4 rewritten as suggested, keeping the Nexus clause since he named the Nexus at 4506; 5: §7 rewritten, with the convenient branch marked; 6: the unverifiable comma clause dropped from the founder-file disclosure; 7: the todolist entry written and the gates run in the git working copy). Optional: "in liquids and in most crystals" added; "in the same proportions" with the no-dichroism condition; "not merely regular"; the rotator/half-wave-plate contrast (Beth 1936) added.
