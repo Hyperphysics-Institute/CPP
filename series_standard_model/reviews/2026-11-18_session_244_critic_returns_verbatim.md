@@ -1563,3 +1563,56 @@ Nothing in this report comes from the user's memory beyond the voice rules you s
 ### Claude's response
 
 All seven required changes taken in (1: the Faraday effect added in §2, the title and §6, with fused quartz losing the effect; 2: "the crests … travel at slightly different speeds" and "the crests of one hand end up half a cycle behind those of the other" in §2, §4 and §6; 3: "the same" in 4506 identified as comparing the two kinds of pair, and spin along the direction of travel, not the polarization angle, stated in §3 and §6; 4: §4 rewritten as suggested, keeping the Nexus clause since he named the Nexus at 4506; 5: §7 rewritten, with the convenient branch marked; 6: the unverifiable comma clause dropped from the founder-file disclosure; 7: the todolist entry written and the gates run in the git working copy). Optional: "in liquids and in most crystals" added; "in the same proportions" with the no-dichroism condition; "not merely regular"; the rotator/half-wave-plate contrast (Beth 1936) added.
+
+## Patch 4508 — Independent critic (fresh context; read the 4508 reading, founder file and script, ran the script, against 4502, 4506, 4507, THEO-QM-5 and todolist.md)
+
+### Return (verbatim)
+
+**4508 critique: ACCEPT WITH CHANGES**
+
+**What I checked:** I ran the script. It passes, its output matches the table pasted into §4 line for line, and the physics in it is right. ψ⁻ with R(90) on Bob becomes −(HH+VV). Alice's marginal stays 0.5. Both time orders leave Bob at angle a. The TODO list carried in §6 matches 4507 §5 item for item.
+
+Where the text goes wrong is on what the "turn" is before Alice measures. That error shows up in §2, §4, §5 and in the TODO-4507-a bookkeeping.
+
+**Required changes**
+
+1. **§4, the "Bob's photon passes the plate first" bullet: "at right angles in the frame of Bob's photon's own turned planes".** This doesn't hold together. Before Alice measures, Bob's photon has no polarization of its own (its reduced state is maximally mixed). Rotating a mixed state leaves it unchanged, so locally there are no "planes" that have been turned. The plate changes only the joint state, from ψ⁻ (at right angles) to Φ⁺ (parallel). Suggested wording: "…must take that earlier turn into account. Taken by itself, Bob's photon is unpolarized before and after the plate (it passes half at every angle, as Alice's does), so the turn cannot be read from a plane Bob's photon already has. What the plate changes is the pair: from the state whose results come out at right angles to the state whose results come out parallel. So either Bob's photon carries a record of the angle it has been turned through since the pair was made, and the Nexus's update reads it, or the turn is entered in the Nexus's record of the pair when it happens."
+
+2. **§4, last sentence of that bullet, and TODO-4508-a: "not a fixed rule … but depends on what each photon has gone through since the pair was made".** This overclaims. In QM the rule is fixed: condition the current joint state on Alice's result. What changes is the joint state, which local operations update as they happen. No history is needed beyond the current state. Suggested wording: "Either way, the orientation is not fixed once at the source ('at right angles to the other result'); it follows from the pair's current state, which the plate has changed." Make the matching edit in TODO-4508-a ("the orientation rule depends on the pair's current state, updated by local operations", replacing "depends on each photon's history") and in §7 ("it has to work from the pair's state as the quartz left it").
+
+3. **§4, the either/or.** 4502 §3 concluded that in CPP "the photon turns" and "the record changes" are one event described two ways, because a record that acts is part of reality. Presenting "carried in Bob's photon" and "entered in the Nexus record" as two alternatives, without that reference, reads as reopening the point. Add: "(4502 §3 holds these to be one event described two ways; the question here is what is turned, given that Bob's photon alone shows no plane.)"
+
+4. **§2: "his is the one that fits DP-arc planes" and "That is the standard account in CPP terms".** Both are overclaims. The circular-parts description is the same change, and it is the one that ties to spin (4507 §3). Suggested wording: "His picture matches the standard account, stated in CPP terms: … So 'the plane is turned' and 'the timing between the hands is shifted' are two descriptions of one change; his is stated in DP-arc planes." Make the same change in §7 sentence 1 and §8 "Agreed".
+
+5. **§2 and §6: "TODO-4507-a answered in part: the change lives in Bob's photon, as a turn of its DP-arc planes".** Given change 1, this claims more than his answer settles. The plate acts on Bob's photon, but what it changes shows up only in the pair. Suggested wording: "TODO-4507-a answered in part: in his picture the plate acts on Bob's photon by turning its DP-arc planes; where the change is kept when Bob's photon is unpolarized (before Alice measures) is TODO-4508-a." In §6, also state the status of TODO-4507-a explicitly: "remainder carried as TODO-4508-a; TODO-4507-a closed into it" (or "carried in part"). Right now it is neither carried nor closed.
+
+6. **§5 question: leading, and it skips the physical crux.** "How does it take account of the turn the quartz has already given it?" assumes the Nexus does the accounting, which §8 itself marks as the branch convenient to Claude. It also assumes the photon has definite planes to turn. Suggested question: "**Bob's photon passes the handed quartz first. Before Alice measures, Bob's photon on its own has no polarization: it passes half the time at every angle, with or without the quartz. A moment later, by the universal Moment, Alice's photon passes her polarizer at 0°, and Bob's must come out parallel, not at right angles. In your picture, what in Bob's photon did the quartz turn, given that it had no plane of its own yet, and where is that turn kept, in Bob's photon or in the Nexus's record of the pair, so that the orientation at Alice's Moment comes out parallel?**"
+
+7. **Header "Bears on … TODO-4506-a, -c".** §6 re-scopes only -a and lists -c under carried unchanged. Either drop "-c" from the header, or say in §6 how it bears: carrying the turn in Bob's photon is the "local detail read through the Nexus" option of TODO-4506-c.
+
+8. **§7 voice: "it's simple".** This labels the case. Replace "If Alice measures first, it's simple: the Nexus orients…" with "If Alice measures first, the Nexus orients…". I found no "plainly", "honestly", "at all", importance labels or flattery elsewhere in §7.
+
+**Fidelity**
+
+- **His first bullet.** It is tangled. Its likely sense is "Bob's and Alice's photons were no longer at right angles to each other because of the quartz", a first draft of bullet 2. §1 leaves it out without saying so, and the extracted statements in the founders_voice file leave out bullets 1–2. This is acceptable, but add one clause to §1: "(his first bullet reads as a first draft of his second)".
+- **"The two photons were of the same polarization, rather than being opposite."** This matches the setup: ψ⁻ gives results at right angles, and with the plate the results are parallel, at matched settings. Optionally note in §7 that his "opposite" means at right angles, since linear polarizations at 0° and 180° are the same, and that "same" holds when the two polarizers are set at matched angles.
+- **"The point is his second."** This is fair, since the effect is on the relation, not on Alice. "Not an unexpected relationship: quantum mechanics predicts it" is accurate.
+
+**Physics confirmed correct**
+
+- **Turning the plane by an angle equals a relative shift of twice that angle between the circular parts.** Correct: R(θ) takes the circular parts to e^{∓iθ}.
+- **Alice's marginal unchanged; no signalling.** Correct (THEO-QM-5).
+- **Plate first means the Nexus orientation must account for it.** Correct. If the rule stayed "at right angles to Alice's result in the lab", it would give the wrong match in that order.
+- **"In standard QM this is automatic, because the plate and the measurement act on different photons."** Correct. Operators on different subsystems commute (I⊗R and P_a⊗I), so outcome statistics and conditional states don't depend on the order. Optionally add "(their operators commute)".
+
+**Optional notes**
+
+- **"A moment later, by the universal Moment".** This is consistent with CPP, but if the plate and Alice's measurement are spacelike separated, the order exists only through CPP's preferred Moment (TODO-4364-PREFFRAME). Since both orders give identical results, the experiment can't detect that order. A clause saying so in §4 would pre-empt a reader's objection.
+- **The script.** angle() takes real parts, which is fine for the linear states produced here. Part 2 shows conditional states only. Equal joint statistics follow from part 1 plus part 2, which the docstring asserts without testing; that is acceptable.
+- **His word "distorted".** A pure rotation does not distort the photon. §2 silently uses "turns" in its place; that is fine, and a footnote is optional.
+
+No memory items to report.
+
+### Claude's response
+
+All eight required changes taken in; the reading was rewritten (1: the "own turned planes" phrase replaced — Bob's photon alone is unpolarized, the plate changes the pair, and the turn is either carried as a record in Bob's photon or entered in the pair's record; 2: "follows from the pair's current state" in §4, TODO-4508-a and §7; 3: the 4502 §3 one-event reference added; 4: "matches the standard account, stated in CPP terms" in title, §2, §7 and §8, with the circular description tied to spin; 5: TODO-4507-a answered in part and closed into TODO-4508-a; 6: §5 rewritten as suggested; 7: TODO-4506-c re-scoped with the local-detail option; 8: "it's simple" removed). Optional: §1 notes his first bullet as a draft of his second; §2 and §7 note that "opposite" means at right angles and "same" holds at matched angles; "(their operators commute)" and the spacelike/universal-Moment clause added to §4. "Distorted" left as he wrote it, read as "turned".
