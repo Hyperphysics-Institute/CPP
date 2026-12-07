@@ -1616,3 +1616,58 @@ No memory items to report.
 ### Claude's response
 
 All eight required changes taken in; the reading was rewritten (1: the "own turned planes" phrase replaced — Bob's photon alone is unpolarized, the plate changes the pair, and the turn is either carried as a record in Bob's photon or entered in the pair's record; 2: "follows from the pair's current state" in §4, TODO-4508-a and §7; 3: the 4502 §3 one-event reference added; 4: "matches the standard account, stated in CPP terms" in title, §2, §7 and §8, with the circular description tied to spin; 5: TODO-4507-a answered in part and closed into TODO-4508-a; 6: §5 rewritten as suggested; 7: TODO-4506-c re-scoped with the local-detail option; 8: "it's simple" removed). Optional: §1 notes his first bullet as a draft of his second; §2 and §7 note that "opposite" means at right angles and "same" holds at matched angles; "(their operators commute)" and the spacelike/universal-Moment clause added to §4. "Distorted" left as he wrote it, read as "turned".
+
+## Patch 4509 — Independent critic (fresh context; read the 4509 reading, founder file and script, ran the script, against 4503, 4506, 4507, 4508 and todolist.md)
+
+### Return (verbatim)
+
+## Verdict on 4509: ACCEPT WITH CHANGES
+
+The physics and the script hold up. The changes needed are a fidelity problem and two over-specific claims.
+
+**Script check:** I ran `series_standard_model/code/4509_turn_not_measure.py` and it returns PASS. Its output matches the pasted table digit for digit.
+- **State used:** the script works with ψ⁻, not φ⁺. A 90° rotator on Bob turns ψ⁻ into −φ⁺, so E(a,b) = cos 2(a−b).
+- **Case T:** E = +1 at every matched angle, and S = 4 × 0.707 = 2.828 at a = 0, 45 and b = 22.5, 67.5. Those are the optimal CHSH angles for φ⁺.
+- **Case M:** measuring in H/V and then turning gives an equal mix of HH and VV, so E(a,b) = cos 2a · cos 2b. That yields the matched values +1, +0.5, 0 and S = 1.414 at the same angles. Both values are correct.
+- **Fairness of one angle set:** using the same angles for both cases is fair. A measured state is separable, so its best CHSH value over all angles is 2, which is why "to or below" is the right wording.
+- **Any axis:** "fall to or below Bell's bound" holds for every measurement axis, because any one-sided measurement leaves a separable state.
+- **Turn versus measure:** a rotator is unitary, has no outcomes and leaves no record, so it is not a measurement. That is correct. Bob's photon on its own is unpolarized before and after the quartz, also correct.
+
+## Required changes
+
+1. **Fidelity: his 4508 words support a looser reading (title, §2, §5).** In `founders_voice/4508_internal_rotation.md` he himself called the plate a "non-measuring action" (line 14). He also said the results come out "of the same polarization, rather than being opposite" (line 12). So in 4509, "essentially a type of measurement" most likely means "an interaction that acts on / orients the photon", not a measurement with outcomes. His "expected orthogonal" may be a slip, or may refer back to the no-quartz case. The draft reads both as errors and answers "No" to them.
+   - In §2, after "The quartz is not a measurement", add something like: "(In 4508 he called the plate a 'non-measuring action' and said the results come out the same, not opposite; 'measurement' here is read as 'an interaction that orients the photon', and 'orthogonal' as either the no-quartz case or a slip.)"
+   - In §5, replace "The first two need correcting." with: "On the first two, a sharpening rather than a reversal: in 4508 you called the quartz a non-measuring action, and that is right."
+   - Soften the title's "No to the First Two" to "Partly to the First Two".
+
+2. **Fidelity: "oriented however the quartz orients it" is half right (§2 third bullet, §4, §5).** If "orients" means "turns by 90° from whatever it was", his second bullet is correct. What fails is the idea that the quartz sets a particular plane.
+   - Reword the §2 bullet to: "**The quartz orients Bob's photon only in the sense of turning it.** It turns whatever arrives by 90° and does not set it to a plane. Bob's photon, taken by itself, is unpolarized before the quartz and after it (4508 §4)."
+   - Make the same change in the §4 "Answered here" line and in the §5 reply.
+
+3. **Axis wording (§2 test bullet, §5, title).** "The match at 45° would vanish" is true only when the measured axis is H/V. Write "the match at 45° from that axis would vanish". In §5, write "at 45° from that axis the match would vanish".
+
+4. **Kwiat citation is too specific (§2).** Kwiat et al. 1995 (PRL 75, 4337) used type-II noncollinear BBO, with compensators plus half- and quarter-wave plates to prepare the four Bell states. It reported a Bell violation of over 100 standard deviations. It did not use optical-rotator quartz, and 4507 §2 itself separates a half-wave plate from a rotator.
+   - Replace "use such plates and rotators to set which pair state they send" with "use wave plates (like the rotator, they act on every photon and pick no outcome) to set which pair state they send".
+   - Keep "by many standard deviations" or say "over 100".
+
+5. **Voice (§5, line 81).** "labs use such plates on entangled sources with exactly that result" contains "exactly", an emphasis word, and repeats the plate/rotator conflation. Suggested: "and labs that set the pair state with wave plates on entangled sources still find the pair past Bell's limit."
+
+6. **§3 question: add a confirmation clause.** As written it is physical and not leading. "Without settling them into one plane" is the standard physics result, not a presupposition. But it re-asks 4508 §5 almost word for word while assuming his "measurement" was an error. Prefix it with: "When you wrote 'a type of measurement', did you mean an interaction that turns Bob's photon without picking a plane? If so, …" and keep the rest.
+
+## TODO bookkeeping
+
+This is correct against todolist 4508 (line 2664). The carried list matches item for item.
+- TODO-4506-a and -c are correctly marked "as re-scoped at 4508", and -b is unchanged.
+- The TODO-4508-a re-scope and TODO-4509-a "joins TODO-4508-a" are consistent.
+- If change 6 is taken, TODO-4509-a's text should add "(and whether 'measurement' meant a non-picking interaction)".
+
+## Optional notes
+
+- The script's case M is a measurement whose result nobody reads, and it still drops the 45° correlation. One sentence would make this clear: "the record need not be read; any interaction that leaves which-plane information anywhere does this." That supports §2's "left on record" without implying that someone has to look.
+- §1 quotes his words but not his 4508 "non-measuring action"; quoting it alongside would make change 1 visible to the reader.
+- The paste disclosure in the founders_voice file reads accurately. The quoted paragraph is consistent with the content of 4508, but I could not check it against the chat summary itself.
+- §5 contains no "plainly", "honestly", "at all", flattery or importance labels; "exactly" is the only voice issue.
+
+### Claude's response
+
+All six required changes taken in; the reading was rewritten (1: his 4508 "non-measuring action" and "same, not opposite" cited, "measurement" read as an orienting interaction, "orthogonal" as the no-quartz case or a slip, title "Partly to the First Two", §5 "a sharpening rather than a reversal"; 2: "orients only in the sense of turning it" in §2, §4 and §5; 3: "at 45° from that axis" in §2, §5 and the title; 4: Kwiat cited for wave plates, "over 100 standard deviations"; 5: "exactly" removed; 6: §3 opens with the confirmation clause, and TODO-4509-a adds it). Optional: the record-need-not-be-read sentence added to §2; his 4508 words quoted in §1.
