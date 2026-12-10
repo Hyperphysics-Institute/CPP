@@ -1671,3 +1671,75 @@ This is correct against todolist 4508 (line 2664). The carried list matches item
 ### Claude's response
 
 All six required changes taken in; the reading was rewritten (1: his 4508 "non-measuring action" and "same, not opposite" cited, "measurement" read as an orienting interaction, "orthogonal" as the no-quartz case or a slip, title "Partly to the First Two", §5 "a sharpening rather than a reversal"; 2: "orients only in the sense of turning it" in §2, §4 and §5; 3: "at 45° from that axis" in §2, §5 and the title; 4: Kwiat cited for wave plates, "over 100 standard deviations"; 5: "exactly" removed; 6: §3 opens with the confirmation clause, and TODO-4509-a adds it). Optional: the record-need-not-be-read sentence added to §2; his 4508 words quoted in §1.
+
+## Patch 4510 — Independent critic (fresh context; read the 4510 reading, founder file and script, ran the script, against founders_voice 4489 and 4490, 4505, 4506, 4508, 4509, R-A4-JOBS, THEO-QM-5 and todolist.md)
+
+### Return (verbatim)
+
+**Verdict: ACCEPT WITH CHANGES.** I edited no files. The script runs and returns PASS, and its output matches the table pasted in §3 character for character. The physics is sound. The changes below fix citation errors and wording that claims more than he said.
+
+**What I checked**
+- **Script and parameter counts.** A pure state of N qubits has 2^N complex amplitudes, which is 2^(N+1) real numbers; removing normalization and global phase leaves 2^(N+1) − 2. That is correct: 6 at N=2, 2046 at N=10. "3N" (one Bloch vector per part) is correct for each part's own state, which may be mixed. 2^301 is about 4×10^90, so "about 10^90" is acceptable.
+- **The two pair states.** Each photon's own state is I/2 in both, and the two pair states have overlap 0. Verified.
+- **McConnell citation.** Nature 519, 439 (2015), issue 7544, doi 10.1038/nature14293, "…almost 3000 atoms heralded by one photon". The 2910 ± 190 of 3100 matches the abstract as I recall it; I did not re-read the abstract text.
+- **Paste disclosure.** Accurate against 4509 §3. The paste differs only in the "My question for you:" lead-in, "; and after it" against "; after it,", and "plane? And where" against "plane, and where".
+- **TODO bookkeeping.** Consistent with the todolist entry for 4509. 4506-c and 4505-b move correctly from "carried" to "re-scoped", and the rest of the carried list matches item for item.
+
+**Required changes**
+
+1. **Wrong founders_voice file cited (header, title, §2, §5, §6).** The tensor register and "truncate the accounting of entanglement beyond a certain magnitude" are in `founders_voice/4489_nexus_ledger_and_entanglement_budget.md`. That message answers 4488 §6, but 4488 holds no statement from him. "Table of addresses" and "threshold of irrelevance" are in `founders_voice/4490_nexus_two_jobs_and_threshold_of_irrelevance.md`, not 4489. Fix each place:
+   - "Reads against" line: "4489 founder's voice (a tensor register in the GP; 'truncate the accounting of entanglement beyond a certain magnitude'); 4490 (the universe as a table of addresses; the Nexus's two jobs; the threshold of irrelevance)".
+   - "Bears on" line: "4489 (the tensor register; truncation); 4490 (the threshold of irrelevance; R-A4-JOBS)".
+   - Title: "Consistent With 4488–4490" → "Consistent With 4489–4490".
+   - §2 "Continuity" bullet: "his 4489 tensor register (there in the GP) and Nexus-computed vector, 4490's table of addresses and Nexus with two jobs (R-A4-JOBS), 4489's truncation and 4490's threshold of irrelevance".
+   - §5 TODO-4510-c: "bears on 4489's truncation and 4490's threshold of irrelevance".
+   - §6: "what you said in 4489 and 4490 about a register and a threshold of irrelevance".
+   - §7: "consistent with 4489–4490".
+
+2. **TODO-4508-a and TODO-4509-a are only partly answered (§2, §5).** TODO-4509-a has three parts:
+   - (i) whether "measurement" meant an interaction that turns without picking a plane;
+   - (ii) what the quartz does to the DP-arcs;
+   - (iii) where the turn is kept.
+
+   His reply addresses (iii) only, and only at the level of the postulate; it does not mention the quartz. Suggested wording:
+   - §2: "TODO-4508-a and TODO-4509-a (where the turn is kept) answered in his terms, by Claude's application of his postulate to the quartz; TODO-4509-a's other two parts (whether 'measurement' meant a non-picking interaction; what the quartz does to the DP-arcs) were not addressed and are carried."
+   - §5: move TODO-4509-a to "Re-scoped" with that remainder, or carry its parts (i) and (ii) explicitly.
+
+3. **The quartz turn is Claude's application, not his statement (§2 first bullet, §7 "Agreed").** He did not say where the quartz's turn is kept. Mark it:
+   - §2: "Applied to the quartz (Claude's reading of his postulate): when the quartz turns Bob's photon, the change is known at once everywhere…"
+   - §7: "Agreed: his postulate of a universal register; Claude's application of it to the quartz's turn."
+
+4. **"Amount of connectedness" is read too generously (§3 first bullet).** "That is what a register of connections, his 'amount of connectedness', would hold" attributes the joint state to him. His own accounting in 4489 is pairwise: "a corresponding table of the percentage of entanglement of every CP in the Universe". That is about N² numbers, not 2^N, and pairwise amounts do not fix the joint state either. Standard example: the three-qubit GHZ state and the mixture ½(|000⟩⟨000| + |111⟩⟨111|) have the same parts and the same pairs, and differ only in the three-part relation. So the whole-not-parts condition sharpens his words; it does not correct them, and he has not yet said it. Suggested replacement: "A register of connections, his 'amount of connectedness', would have to hold this; a table of pairwise amounts (his 4489 'percentage of entanglement of every CP') would not be enough, since states with identical parts and identical pairs can still differ in a three-part relation." The script could optionally add the GHZ example.
+
+5. **"This is the size of the 'extremely large register'" (§3 first bullet, §6 second paragraph) attributes a meaning to his phrase.**
+   - §3: "This is the size such a register would need."
+   - §6: "…takes about 2 to the power N numbers; that is how large the register you describe would need to be."
+   - Also state "pure state" in §3: a mixed joint state takes 4^N − 1 numbers.
+
+6. **The truncation test leaves out his own definition of the threshold (§3 third bullet, §6, TODO-4510-c).** Two points.
+   - **He cuts by size of effect.** In 4489 he truncates by magnitude ("an effect below the increment of 1 GP displacement"), and in 4490 a tie past the threshold "produces no change/no displacement when measured". A cut defined that way drops only ties that have no effect, so experiment cannot test it. Only a cut that drops ties which would have changed a result can be tested.
+   - **What the McConnell result shows.** It counts how many atoms share the entanglement, not how strong each tie is. The state there is a single excitation shared over about 3,000 atoms, so each pair's share is small (pairwise concurrence about 2/N, roughly 7×10⁻⁴). That makes it a test of weak ties, but the link to his GP-displacement measure has not been derived.
+
+   Suggested replacement for the last sentence of §3's third bullet: "If the threshold drops only ties that would produce no displacement when measured (his 4490 wording), it cannot be tested in this way. If it drops ties that would have had an effect, it must sit beyond what such experiments reach: there about 2,900 atoms shared one excitation, so each pair's share was small (about 1/1,500)." Make the matching change in §6 and in TODO-4510-c.
+
+7. **The §4 question rests on an imprecise premise.** "What keeps Bob's photon from acting on what its CPs know" conflicts with the registered reading. In 4502 and 4506, Bob's photon is acted on: it is oriented by Alice's result. What must not change is Bob's pass rate, averaged over her results. "Turns her strands" is also ambiguous between the strand direction and the pass axis. Suggested question: "**Alice turns her polarizer to 0° or to 45°, by a coin flip, a light-year from Bob. In your picture Bob's photon's CPs know at once which way she turned it and what she got, and Bob's photon is oriented by her result. Yet whatever Alice does, half of Bob's photons pass his polarizer, and he cannot tell her choice from his own counts. In your picture, what keeps Alice's choice out of Bob's counts?**"
+   - Make the same fix in §3's second bullet: "the knowing may act on Bob's photon (it is oriented by Alice's result), but not in any way that changes Bob's own statistics."
+   - Also note in §3 that QM-3 already has the Nexus satisfy no-signalling despite being non-local (4488 §2 cites `mechanism-QM-3.md`). The condition is a registered one applied to his new picture, not a new constraint.
+
+8. **Theology (§2).** "'Every CP is, in effect, the mind of God' is his statement of where the register lives" is an interpretation. His sentence gives the mind of God as the ground of the connection ("and, as a result, has an innate internal connection"). Suggested: "'Every CP is, in effect, the mind of God' is his statement of why every CP has the connection; it is recorded, not registered." §6 leaves the theology alone, which is appropriate.
+
+9. **Voice.**
+   - "entirely different pairs" (§3) and the script's printed "(entirely different)" are emphasis words. Use "different pairs (overlap 0)" and "(orthogonal)". If you change the script output, re-paste the table.
+   - The §3 heading "Two conditions on the register" sits over three bullets. Use "Two conditions and a test".
+   - The rest of §6 is clean: no importance labels, "plainly", "honestly", "at all", or flattery.
+
+**Optional notes**
+- **N=2 table row.** It shows 6 and 6, which could look as if the parts suffice. A footnote could say equal counts do not mean the parts fix the whole, as part 1 shows.
+- **Larger experiments.** Certification of more than 10⁷ atoms in one solid-state entangled state has been reported (Fröwis et al., Nature Communications 8, 907 (2017)). This is from memory; verify before citing. If confirmed, it pushes the truncation bound much further than McConnell.
+- **Register for the whole universe.** For a register over every CP, 2^N with N around 10^80 gives the scale his 4489 "question is how to do so practically" points to. That would bear on TODO-4510-a and -c, if wanted.
+
+**Memory note:** the voice checks in item 9 use the user's saved writing preferences from memory: no emphasis words, importance labels, "plainly", "honestly", or "at all".
+
+### Claude's response
+
+All nine required changes taken in; the reading was rewritten (1: founders_voice citations corrected to 4489 and 4490 throughout; 2: TODO-4509-a's other two parts carried under Re-scoped; 3: the quartz turn marked as Claude's application of his postulate in §2 and §7; 4: the pairwise table named as insufficient, with the three-part example added to the script as part 1b; 5: "the size such a register would need", pure (2^N) and mixed (4^N) stated; 6: the truncation test split by his own size-of-effect definition, with each pair's share in the McConnell state; 7: §4 rewritten as suggested, §3 allows the orientation by Alice's result, and QM-3 cited as the registered condition; 8: the theology recorded as his ground for the connection; 9: "orthogonal" in the script, table re-pasted, "different pairs (overlap 0)", heading "Two conditions and a test"). Optional: the N = 2 note added. The Fröwis et al. 2017 result was not cited, being unverified this patch; the universe-scale register size was not added.
