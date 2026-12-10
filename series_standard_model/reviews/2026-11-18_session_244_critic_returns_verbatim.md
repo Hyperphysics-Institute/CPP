@@ -1743,3 +1743,93 @@ All six required changes taken in; the reading was rewritten (1: his 4508 "non-m
 ### Claude's response
 
 All nine required changes taken in; the reading was rewritten (1: founders_voice citations corrected to 4489 and 4490 throughout; 2: TODO-4509-a's other two parts carried under Re-scoped; 3: the quartz turn marked as Claude's application of his postulate in §2 and §7; 4: the pairwise table named as insufficient, with the three-part example added to the script as part 1b; 5: "the size such a register would need", pure (2^N) and mixed (4^N) stated; 6: the truncation test split by his own size-of-effect definition, with each pair's share in the McConnell state; 7: §4 rewritten as suggested, §3 allows the orientation by Alice's result, and QM-3 cited as the registered condition; 8: the theology recorded as his ground for the connection; 9: "orthogonal" in the script, table re-pasted, "different pairs (overlap 0)", heading "Two conditions and a test"). Optional: the N = 2 note added. The Fröwis et al. 2017 result was not cited, being unverified this patch; the universe-scale register size was not added.
+
+## Patch 4511 — Independent critic (fresh context; read the 4511 reading, founder file and script, ran the script, against 4479, 4502, 4504, 4505, 4510 and todolist.md)
+
+### Return (verbatim)
+
+**Verdict: accept with changes.** The script runs and passes, and its output matches the table pasted in §2 exactly. The copies arithmetic is right. Three things need fixing before this goes in:
+- the lock-2 logic and how it is mapped onto his words;
+- closing TODO-4510-b, which claims more than his answer supplies;
+- the radio-to-gamma ratio, the spin wording, and the gamma-ray polarizer in §4.
+
+**Checks**
+- **Copies calculation: correct.**
+  - After Alice measures at 0°, all of Bob's copies agree at a 0° polarizer. After 45°, they all agree with probability 2·2^-k.
+  - The guessing rule is "say 0° if all agree, 45° otherwise." It gives P = 1 − 2^-k, so 0.5 for one copy and 0.99902 for ten. "999 times in a thousand" is right.
+  - With one copy, Bob's average state is the same either way (I/2), so 0.5 is the best any measurement can do. The rule is the best one for these measure-at-0° data. A joint measurement on all k copies could do slightly better, so 0.999 is a lower bound (optional to say so).
+- **"Action per cycle h = E·T": correct.** It is E = hν restated, not a separate fact.
+- **Radio-to-gamma ratio "~10^15": not supported as written.**
+  - 100 MHz FM radio against a 1 MeV gamma ray (2.4×10^20 Hz) gives about 2.4×10^12.
+  - 1 MHz AM radio against 1 MeV gives about 2.4×10^14.
+  - 10^15 needs about 1 MHz against 10 MeV.
+  - The ratio across the two bands runs from about 10^10 to above 10^17, so it has to be tied to named frequencies.
+- **TODO bookkeeping: matches the 4510 entry.**
+  - The carried list is 4510's list plus TODO-4510-c, TODO-4509-a (as re-scoped at 4510) and TODO-4506-c (as re-scoped at 4510).
+  - TODO-4508-a is correctly no longer carried.
+  - No 4511 entry exists in todolist.md yet. Under D-9 it has to go in the same patch.
+- **Paste disclosure: reads accurately.** The founders_voice note says the "Plain Language summary:" paragraph and the "You:" line are his paste of the 4510 chat summary, split in two. The first matches 4510 §3/§6 and the second paraphrases 4510 §4. I could not check this against the chat itself.
+
+**Required changes**
+
+1. **§2, lock 2 and the sentence "take away any one and a signal gets through" (also §6, para 1).**
+   - Within quantum mechanics lock 2 cannot be taken away: it is the no-signalling theorem.
+   - It is still logically separate from lock 1. A result Alice cannot choose but whose odds are biased by axis would signal. Example: 70/30 at 0° and 50/50 at 45° gives Bob 70% against 50% at 90°.
+   - So "random" is not enough. The odds must be exactly ½ at every axis (the Born rule).
+   - Suggested addition after lock 2: "In quantum mechanics lock 2 is a theorem, not a separate assumption: with Born-rule odds the average is the same for every axis. For CPP it is a condition: a result Alice cannot choose, but whose odds depended on her axis, would still signal. Random is not enough; the odds must be one half at every axis."
+   - Change "take away any one and a signal gets through" to: "if any one failed, a signal would get through."
+
+2. **§2 mapping paragraph and §6 ("names locks 1 and 3"; "names the first and third").**
+   - His Bob-side randomness is the single random pass or block. That is not the no-copy lock.
+   - One random outcome hides nothing unless its odds are the same for every axis (lock 2) and Bob cannot repeat it on copies (lock 3).
+   - Suggested wording: "his 'randomness on both sides' names lock 1 on Alice's side and, on Bob's side, the single random pass or block, which tells Bob nothing because of locks 2 and 3 together."
+   - In §6: "Your 'randomness on both sides' names Alice's side, and on Bob's side the single pass or block; what makes Bob's side tell him nothing is that its odds are the same whatever Alice chose, and that he has only one photon."
+
+3. **§2, §5, todolist: do not close TODO-4510-b.**
+   - 4510-b asked that Bob's pass rate not depend on Alice's setting. That is lock 2, and Claude supplied it, not him.
+   - It also named his "how much of that connection is relevant/effective in moving the CP", which his reply does not address.
+   - Re-scope it instead: "gains his answer (randomness on both sides: locks 1 and the Bob-side outcome); owed in CPP terms: why Alice's random result has odds ½ at every axis, so that Bob's photon averages the same (lock 2); his 'relevant/effective' connection carried." Or open TODO-4511-b for this.
+   - Drop "TODO-4510-b answered in his terms" from §2.
+   - In §7, mark closing 4510-b as the convenient branch.
+
+4. **§2, Valentini paragraph, and the TODO-4505-b re-scope.**
+   - Valentini's signalling comes from a non-equilibrium spread of the hidden detail, which is lock 2 failing, as well as from reading or selecting the detail (lock 1).
+   - 4505 line 52 already ties this to quantum equilibrium.
+   - Change "lock 1 of §2 rests on it" to "locks 1 and 2 of §2 rest on it (lock 2 is the quantum-equilibrium condition of 4505 §3)."
+
+5. **Radio-to-gamma ratio in §3 ("about 10^15" twice), §4 and §6 ("million billion").**
+   - Name the frequencies, e.g. "an FM radio photon (100 MHz) and a 1 MeV gamma ray (about 2.4×10^20 Hz): the gamma ray carries about 2×10^12 (two million million) times more energy, because it cycles that much faster."
+   - Or say "a trillion times or more, depending on the two chosen."
+
+6. **Spin wording in the title, §3, §6 and §4 ("carries the same spin, ħ").**
+   - A photon is a spin-1 particle. Along its direction of travel its spin is +ħ or −ħ (helicity). A linearly polarized photon is an equal mix of the two and has zero average spin.
+   - Suggested for §3: "every photon is spin 1: measured along its direction of travel, its spin is +ħ or −ħ, the same size for radio and gamma ray."
+   - Title: "the Same Spin, ±ħ, and the Same h of Action per Cycle."
+   - Add in §3 that "action per cycle h" is E = hν restated (E·T = hν·(1/ν)).
+
+7. **§4: the gamma-ray polarizer is not a physical picture.**
+   - No polarizer works for gamma rays; gamma polarization is measured by Compton scattering.
+   - Replace with: "A radio photon and a gamma-ray photon are each absorbed whole, never in part, and each has spin ħ along its travel."
+   - This also removes "whole or not at all", which sits close to the "at all" voice ban.
+
+8. **§4: the question should offer the third reading.**
+   - §3 raises "per unit time, or per CP", but §4 gives only two options, and the first is framed as the one that agrees with standard physics.
+   - Add: "… or is the total the same while each CP's displacement is larger in the gamma ray (it is packed into a smaller space)?"
+   - It would also help to ask what "displacement" measures, since his "in hbar units of action" gives it units of action, not length.
+
+9. **§2 references.**
+   - "(4502 §2, script part 3)" in lock 1 and "(script)" in lock 3 point to different scripts.
+   - Write "4502 script, part 3" and "4502 script, part 2", and "4511 script" for the copies.
+
+10. **todolist.md:** write the 4511 entry in the same patch (D-9), word for word with §5 as revised by changes 3 and 4. Run code/deferral_gate.py.
+
+**Optional notes**
+- Lock 3: say "copies made after Alice measures." Copying before she measures is a different and murkier case.
+- Script: the 20-copy row prints 1.0000 because of rounding (the value is 0.999999). The script uses a closed-form formula rather than quantum states. It could build the conditional density matrices and check them, but this is not required.
+- §3, another reading: a low-energy photon has a longer wavelength and is spatially larger, which also cuts against "a very small total displacement."
+- §6 voice: no banned words found. "Physics forbids the copies" is fine. Pronoun use is fine.
+- Fidelity otherwise: his statements are quoted accurately and in context, and "the message … does show up instantly" read as the 4502 turn is fair.
+
+### Claude's response
+
+All ten required changes taken in; the reading was rewritten (1: lock 2 stated as a theorem in quantum mechanics and a condition for CPP, with the 70/30 example and "the odds must be one half at every axis"; "if any one failed"; 2: his "randomness on both sides" mapped to lock 1 and Bob's single outcome, in §2 and §6; 3: TODO-4510-b re-scoped, not closed, with lock 2 owed in CPP terms and his "relevant/effective" carried, and the convenient branch marked in §7; 4: locks 1 and 2 tied to TODO-4505-b and quantum equilibrium; 5: FM 100 MHz against 1 MeV, about 2 × 10^12, in §3, §4 and §6; 6: spin 1, ±ħ along travel, in title, §3, §4 and §6, and h per cycle as E = hν restated; 7: §4 uses absorption, not a polarizer; 8: §4 offers the third reading and asks what "displacement" measures; 9: script references named; 10: todolist entry written, gates run). Optional: "copies made after Alice measures"; the 20-copy rounding noted; the lower-bound note; the low-energy-photon-is-larger remark.
